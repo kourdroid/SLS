@@ -90,6 +90,13 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Non-Functional Requirements (from Constitution)
+
+- **NFR-001**: All codebase context retrieval MUST be performed via Context7 MCP.
+- **NFR-002**: Frontend and CMS separation MUST be strictly typed (Next.js / PayloadCMS).
+- **NFR-003**: Animations MUST use Framer Motion (or GSAP for heavy tasks).
+- **NFR-004**: System icons MUST use Phosphor Icons.
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]

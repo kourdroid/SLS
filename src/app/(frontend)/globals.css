@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FFCD0E;
+  --color-stone-900: #1c1917;
+  --color-neutral-100: #f5f5f5;
+  --color-grey: #C8C3C4;
+  --font-rubik: 'Rubik', sans-serif;
+  --container-max-width: 1680px;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-rubik);
+    background-color: var(--color-white);
+    color: var(--color-stone-900);
+    overflow-x: hidden;
+  }
+}

@@ -48,9 +48,10 @@ description: "Task list template for feature implementation"
 
 **Purpose**: Project initialization and basic structure
 
+- [ ] T000 Query Context7 for Next.js, PayloadCMS, and Supabase context/best practices
 - [ ] T001 Create project structure per implementation plan
-- [ ] T002 Initialize [language] project with [framework] dependencies
-- [ ] T003 [P] Configure linting and formatting tools
+- [ ] T002 Initialize Next.js project with PayloadCMS and Supabase dependencies
+- [ ] T003 [P] Configure linting, formatting, and UI libraries (Framer Motion, Phosphor Icons)
 
 ---
 

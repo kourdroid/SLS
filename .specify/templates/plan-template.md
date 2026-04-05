@@ -17,21 +17,24 @@
   the iteration process.
 -->
 
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
-**Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [e.g., library/cli/web-service/mobile-app/compiler/desktop-app or NEEDS CLARIFICATION]  
-**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
-**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
+**Language/Version**: TypeScript / Node.js
+**Primary Dependencies**: Next.js, PayloadCMS, Framer Motion, GSAP, Phosphor Icons
+**Storage**: PostgreSQL (via Supabase)
+**Testing**: [e.g., Jest, Cypress, Playwright or NEEDS CLARIFICATION]  
+**Target Platform**: Web
+**Project Type**: CMS Website
+**Performance Goals**: Fast page loads, smooth animations (60 fps)
+**Constraints**: Strict typing, Context7-first discovery
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
 
 ## Constitution Check
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Context7-First Discovery**: Has the Context7 MCP been used to retrieve context before generating plans or code?
+- [ ] **Next.js & PayloadCMS Synergy**: Are the responsibilities between frontend (Next.js) and CMS (PayloadCMS) clearly delineated?
+- [ ] **Supabase Postgres Foundation**: Does the data model adhere to Supabase PostgreSQL best practices?
+- [ ] **Purposeful Animation & Styling**: Are animations using Framer Motion (or GSAP only for heavy tasks)? Are icons from Phosphor Icons?
 
 ## Project Structure
 
@@ -56,39 +59,13 @@ specs/[###-feature]/
 -->
 
 ```text
-# [REMOVE IF UNUSED] Option 1: Single project (DEFAULT)
+# Web application layout
 src/
-├── models/
-├── services/
-├── cli/
-└── lib/
-
-tests/
-├── contract/
-├── integration/
-└── unit/
-
-# [REMOVE IF UNUSED] Option 2: Web application (when "frontend" + "backend" detected)
-backend/
-├── src/
-│   ├── models/
-│   ├── services/
-│   └── api/
-└── tests/
-
-frontend/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   └── services/
-└── tests/
-
-# [REMOVE IF UNUSED] Option 3: Mobile + API (when "iOS/Android" detected)
-api/
-└── [same as backend above]
-
-ios/ or android/
-└── [platform-specific structure: feature modules, UI flows, platform tests]
+├── app/                  # Next.js App Router
+├── components/           # React Components (Framer Motion, Phosphor Icons)
+├── payload/              # PayloadCMS configurations and collections
+├── lib/                  # Utilities and Supabase clients
+└── tests/                # Testing framework
 ```
 
 **Structure Decision**: [Document the selected structure and reference the real
