@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { SLSLogo } from './icons/SLSLogo';
 
 export const Footer = () => {
   return (
@@ -9,23 +10,9 @@ export const Footer = () => {
           
           {/* Column 1: Brand & About */}
           <div className="flex flex-col space-y-6">
-            {/* Logo Placeholder (Visual match to the screenshot) */}
-            <div className="flex items-center gap-3">
-              <div className="w-12 h-12 relative flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 100 100" fill="none" className="w-full h-full text-[var(--color-primary)]">
-                  <path d="M20,60 C40,80 80,60 90,20" stroke="currentColor" strokeWidth="6" strokeLinecap="round" />
-                  <circle cx="28" cy="20" r="8" fill="white" />
-                  <path d="M10,80 C30,90 70,80 90,40" stroke="white" strokeWidth="4" strokeLinecap="round" />
-                </svg>
-              </div>
-              <div className="flex flex-col">
-                <span className="text-2xl font-bold tracking-tight text-white leading-none mb-1">
-                  SLS <span className="font-normal text-white">Partner</span>
-                </span>
-                <span className="text-[11px] font-medium text-white/70 uppercase tracking-wide">
-                  Shining Logistics Solution
-                </span>
-              </div>
+            {/* Logo */}
+            <div className="flex items-center">
+              <SLSLogo width={160} height={45} className="text-white" />
             </div>
             
             <p className="text-[12px] text-neutral-400 leading-relaxed text-justify max-w-sm">

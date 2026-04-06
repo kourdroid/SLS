@@ -15,9 +15,9 @@ export const Ecosystem = () => {
           {/* Card 1: Experts (Col 1-3, Row 1-2) */}
           <div className="lg:col-span-3 lg:col-start-1 lg:row-span-2 lg:row-start-1 bg-white rounded-xl p-8 flex flex-col shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 relative overflow-hidden min-h-[400px]">
             {/* Image Placeholder (Top/Background) */}
-            <div className="absolute inset-x-0 top-0 h-2/3 bg-gray-100 rounded-t-xl overflow-hidden">
+            {/* <div className="absolute inset-x-0 top-0 h-2/3 bg-gray-100 rounded-t-xl overflow-hidden">
                <div className="w-full h-full object-cover opacity-20 bg-[url('https://images.unsplash.com/photo-1573164713988-8665fc963095?w=500&auto=format&fit=crop')] bg-cover bg-center"></div>
-            </div>
+            </div> */}
             
             <div className="mt-auto relative z-10 pt-4 bg-white">
               <h3 className="text-[#1A1A1A] font-bold text-[17px] mb-2 font-['Rubik'] text-center">Experts & Conseil</h3>
@@ -36,9 +36,9 @@ export const Ecosystem = () => {
               </p>
             </div>
             {/* Absolute Image Mask */}
-            <div className="absolute top-1/2 -translate-y-1/2 right-[-20px] w-48 h-40 flex items-center justify-center transform rotate-[-5deg] ">
+            <div className="absolute top-1/2 -translate-y-1/2 right-[-20px] w-80 h-80 flex items-center justify-center transform rotate-[-5deg] ">
                 {/* <span className="text-gray-400 text-xs text-center px-4">Image<br/>(Chip/Processor)</span> */}
-                <Image src="/assets/images/ecosystem/solutions-digitales.png" alt="Solutions Digitales" width={100} height={100} />
+                <Image src="/ecosystem/solution-digital.png" alt="Solutions Digitales" width={2000} height={2000} />
             </div>
           </div>
 
@@ -60,9 +60,11 @@ export const Ecosystem = () => {
           {/* Card 4: Solutions Modulaires (Col 4-8, Row 2) */}
           <div className="lg:col-span-5 lg:col-start-4 lg:row-span-1 lg:row-start-2 bg-white rounded-xl p-8 flex flex-col justify-center shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 relative overflow-hidden min-h-[200px]">
             {/* Absolute Image Mask (Left side) */}
-            <div className="absolute top-1/2 -translate-y-1/2 -left-6 w-48 h-32  z-0">
+            <div className="absolute top-0  -left-6 w-80  z-0">
                 {/* <span className="text-gray-400 text-xs">Image<br/>(Binoculars)</span> */}
-                <Image src="/ecosystem/solutions-digital.png" alt="Solutions Digitales" width={500} height={500} className='w-60 h-60 object-cover' />
+                <Image src="/ecosystem/solution modulaire.png" alt="Solutions Digitales" width={1000} height={1000
+
+                } className='w-80' />
             </div>
             
             <div className="relative z-10 w-[55%] ml-auto text-right">
@@ -74,7 +76,7 @@ export const Ecosystem = () => {
           </div>
 
           {/* Card 5: Partenaires Technologiques (Col 9-12, Row 2-3) */}
-          <div className="lg:col-span-4 lg:col-start-9 lg:row-span-2 lg:row-start-2 bg-white rounded-xl p-8 flex flex-col shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 overflow-hidden min-h-[400px]">
+          <div className="lg:col-span-4 relative lg:col-start-9 lg:row-span-2 lg:row-start-2 bg-white rounded-xl p-8 flex flex-col shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 overflow-hidden min-h-[400px]">
             {/* Absolute Image Mask (Top) */}
             <div className="absolute top-1/2 -translate-y-1/2   z-0">
                 {/* <span className="text-gray-400 text-xs">Image<br/>(Binoculars)</span> */}
@@ -92,8 +94,8 @@ export const Ecosystem = () => {
           {/* Card 6: Pilotage & KPI (Col 1-5, Row 3) */}
           <div className="lg:col-span-5 lg:col-start-1 lg:row-span-1 lg:row-start-3 bg-white rounded-xl p-8 flex flex-col justify-center shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 relative overflow-hidden min-h-[200px]">
              {/* Absolute Image Mask (Left/Bottom) */}
-             <div className="absolute -bottom-4 -left-6 w-48 h-44 bg-gray-100 rounded-tr-[40px] flex items-center justify-center shadow-lg transform rotate-[-5deg]">
-                <span className="text-gray-400 text-xs">Image<br/>(Laptop)</span>
+             <div className="absolute -top-6 -left-6 w-96  transform rotate-[-5deg]">
+                <Image src="/ecosystem/kpi.png" alt="Solutions Digitales" width={3000} height={3000} className='w-full h-full object-cover' />
             </div>
             
             <div className="relative z-10 w-[55%] ml-auto">
