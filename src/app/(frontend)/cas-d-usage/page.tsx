@@ -12,7 +12,11 @@ export default function UseCasesPage() {
     <main className="flex flex-col min-h-screen bg-[#F7F7F7]">
       <HeroUseCases />
       <UseCaseGrid />
-      <CtaBanner />
+      <CtaBanner
+        heading="Prêt à optimiser votre logistique ?"
+        body="Contactez nos équipes pour un premier échange et découvrez comment nous pouvons transformer votre supply chain"
+        button={{ label: 'Contactez-nous', url: '/contact' }}
+      />
     </main>
   );
 }

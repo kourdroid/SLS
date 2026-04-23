@@ -1,22 +1,27 @@
-'use client';
-import React, { useState } from 'react';
+'use client'
+import React, { useState } from 'react'
 
-const faqs = [
-  { question: 'Comment se déroule un premier rendez-vous ?', answer: 'Lors de notre premier échange, nous analysons vos besoins spécifiques, vos processus actuels et vos objectifs pour définir la meilleure approche d\'accompagnement.' },
-  { question: 'Travaillez-vous uniquement avec de grands comptes ?', answer: 'Nous accompagnons des entreprises de toutes tailles, des PME aux grands groupes internationaux, avec des solutions adaptées à chaque échelle.' },
-  { question: 'Proposez-vous des solutions sur mesure ?', answer: 'Absolument. Chaque chaîne d\'approvisionnement est unique, c\'est pourquoi toutes nos recommandations et stratégies sont personnalisées.' },
-  { question: 'Intervenez-vous à l\'international ?', answer: 'Oui, nous accompagnons nos clients sur des projets d\'envergure internationale grâce à notre réseau de partenaires et notre expertise globale.' },
-  { question: 'Quels sont vos délais de mise en œuvre ?', answer: 'Les délais varient selon la complexité du projet. Un audit rapide peut prendre quelques semaines, tandis qu\'une transformation complète s\'étale sur plusieurs mois.' },
-  { question: 'Assurez-vous la formation de nos équipes ?', answer: 'Oui, le transfert de compétences fait partie intégrante de notre approche pour pérenniser les résultats obtenus.' },
-  { question: 'Comment mesurez-vous la performance de vos solutions ?', answer: 'Nous définissons ensemble des KPIs précis (coûts, délais, qualité) avant le début du projet et assurons un suivi régulier de ces indicateurs.' },
-];
+type FAQItem = {
+  question: string
+  answer: string
+  id?: string | null
+}
 
-export const FAQ = () => {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+export const FAQ = ({
+  heading,
+  subheading,
+  items,
+}: {
+  heading: string
+  subheading?: string | null
+  items?: FAQItem[] | null
+}) => {
+  const [openIndex, setOpenIndex] = useState<number | null>(null)
+  const safeItems = items ?? []
 
   const toggleFaq = (index: number) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
+    setOpenIndex(openIndex === index ? null : index)
+  }
 
   return (
     <section className="bg-[#F9F9F9] py-24" id="faq">
@@ -25,17 +30,17 @@ export const FAQ = () => {
           
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-[32px] font-bold text-[#1A1A1A] mb-3">
-              Questions fréquentes
+              {heading}
             </h2>
             <p className="text-[#9CA3AF] text-[15px]">
-              Trouvez rapidement les réponses à vos questions
+              {subheading || ''}
             </p>
           </div>
 
           <div className="space-y-4">
-            {faqs.map((faq, index) => (
+            {safeItems.map((faq, index) => (
               <div 
-                key={index} 
+                key={faq.id || index} 
                 className="border border-neutral-100 rounded-xl overflow-hidden bg-white hover:border-neutral-200 transition-colors"
               >
                 <button
@@ -74,5 +79,5 @@ export const FAQ = () => {
         </div>
       </div>
     </section>
-  );
-};
+  )
+}
