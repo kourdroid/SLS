@@ -1,0 +1,1926 @@
+* {
+  box-sizing: border-box;
+}
+
+.home2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f7f7f7;
+  width: 1920px;
+  height: 6626px;
+  overflow: hidden;
+
+  .vector {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+  }
+
+  .enSavoirPlus {
+    flex-shrink: 0;
+    line-height: 28px;
+    letter-spacing: 0;
+    color: #ffcd0e;
+    font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 24px;
+  }
+
+  .autoWrapper {
+    position: relative;
+    width: 1920px;
+    height: 950px;
+
+    .button {
+      flex-shrink: 0;
+      line-height: 24px;
+      letter-spacing: 0;
+      color: #ffffff;
+      font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .home {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1920px;
+      height: 950px;
+
+      .consulting1 {
+        position: absolute;
+        top: -101px;
+        left: -178px;
+        width: 2181px;
+        height: 1033px;
+      }
+
+      .rectangle5 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 1920px;
+        height: 937px;
+        background-image: linear-gradient(
+          134.73deg,
+          #1d1d1bb0 37.57%,
+          #1d1d1b00 74.14%
+        );
+      }
+
+      .rectangle69 {
+        position: absolute;
+        top: 704px;
+        left: 0;
+        width: 1920px;
+        height: 315px;
+        background-image: linear-gradient(
+          0deg,
+          #ffffff 27.95%,
+          #ffffffc4 47.6%,
+          #ffffff80 64.7%,
+          #ffffff00 100%
+        );
+      }
+
+      .frame136 {
+        display: flex;
+        position: absolute;
+        top: 253px;
+        left: 263px;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 699px;
+        height: 504px;
+        row-gap: 130px;
+
+        .group3 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          margin-right: -470px;
+
+          .sLsSmartLogisticsSol {
+            width: 1169px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 70px;
+            font-weight: 700;
+            text-transform: UPPERCASE;
+          }
+
+          .unActeurDeRfRencePou {
+            margin: 40px 0px 0px;
+            width: 653px;
+            height: 112px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+          }
+        }
+
+        .frame34 {
+          display: inline-flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 34px;
+          margin-right: 56px;
+
+          .cTaButton {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+            border-radius: 10px;
+            background: #ffcd0e;
+            padding: 16px 20px;
+          }
+
+          .secondaryButton {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+            border: 2px solid #ffffff;
+            border-radius: 10px;
+            padding: 14px 18px;
+          }
+        }
+      }
+    }
+
+    .navbar2 {
+      display: flex;
+      position: absolute;
+      top: 0;
+      right: -40px;
+      align-items: center;
+      border-width: 0px 0px 1px;
+      border-style: solid;
+      border-color: #f7f7f7;
+      padding-right: 52px;
+      width: 1960px;
+      height: 104px;
+      overflow-y: auto;
+
+      .navbar {
+        display: flex;
+        align-items: flex-start;
+        box-shadow: 0px 4px 4px 0px #00000040;
+        padding: 24px 0px 15px 114px;
+        width: 1908px;
+        overflow: hidden;
+
+        .lightLogo {
+          width: 207px;
+          height: 65px;
+          overflow: hidden;
+        }
+
+        .frame105 {
+          display: inline-flex;
+          position: relative;
+          align-items: center;
+          margin-left: 586px;
+          border-radius: 23px;
+          padding-right: 262px;
+          padding-left: 262px;
+
+          .menuItem {
+            flex-shrink: 0;
+            padding: 16px 20px;
+            line-height: 24px;
+            letter-spacing: 0;
+            color: #ffcd0e;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+
+          .menuItem2 {
+            flex-shrink: 0;
+            padding: 10px 20px;
+            line-height: 24px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+
+          .menuItem3 {
+            flex-shrink: 0;
+            padding: 16px 20px;
+            line-height: 24px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+
+          .frame32 {
+            display: inline-flex;
+            position: absolute;
+            top: 0;
+            left: 774px;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+            border-radius: 10px;
+            background: #ffcd0e;
+            padding: 16px 20px;
+            width: 119px;
+            height: 56px;
+          }
+
+          .frame207 {
+            position: absolute;
+            top: 18px;
+            left: 587px;
+            flex-shrink: 0;
+            z-index: 1;
+            width: 31px;
+            height: 24px;
+          }
+        }
+      }
+    }
+  }
+
+  .autoWrapper3 {
+    position: relative;
+    margin-top: 34px;
+    width: 1920px;
+    height: 925px;
+
+    .frame98 {
+      display: flex;
+      position: absolute;
+      top: 0;
+      left: 0;
+      align-items: center;
+      justify-content: space-between;
+      background: #ffffff;
+      padding: 310px 120px 69px;
+      width: 1920px;
+      height: 925px;
+
+      .group23 {
+        flex-shrink: 0;
+        width: 970px;
+        height: 546px;
+      }
+
+      .frame100 {
+        display: flex;
+        position: absolute;
+        top: 305px;
+        left: 1117px;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-end;
+        width: 683px;
+        height: 493px;
+        row-gap: 30px;
+
+        .quiSommesNous {
+          flex-shrink: 0;
+          align-self: stretch;
+          letter-spacing: 0;
+          color: #000000;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 36px;
+          font-weight: 500;
+        }
+
+        .fortsDePlusDe20AnsDe {
+          flex-shrink: 0;
+          align-self: stretch;
+          width: 683px;
+          height: 420px;
+          text-align: justify;
+          letter-spacing: 0;
+          color: #000000;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 24px;
+        }
+      }
+
+      .enSavoirPlus2 {
+        display: inline-flex;
+        position: absolute;
+        top: 827px;
+        left: 1117px;
+        flex-shrink: 0;
+        align-items: center;
+        column-gap: 17px;
+        z-index: 1;
+        width: 197px;
+        height: 28px;
+      }
+    }
+
+    .nosReferences {
+      display: flex;
+      position: absolute;
+      top: -34px;
+      left: 0;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 1920px;
+      height: 259px;
+
+      .ilsNousFontConfiance {
+        margin: 0px 0px 0px 764px;
+        line-height: 43px;
+        letter-spacing: 0;
+        color: #1d1d1b;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 36px;
+        font-weight: 500;
+      }
+
+      .group95 {
+        position: relative;
+        margin-top: 38px;
+        width: 1920px;
+        height: 178px;
+
+        .referencesSlider {
+          display: flex;
+          position: absolute;
+          top: 0;
+          left: 0;
+          align-items: center;
+          width: 1920px;
+          height: 158px;
+          overflow: hidden;
+
+          .frame125 {
+            display: flex;
+            align-items: flex-start;
+            padding-top: 7px;
+            width: 4368px;
+
+            .toshibaPngLogo2 {
+              flex-shrink: 0;
+              width: 151px;
+              height: 151px;
+            }
+
+            .autoWrapper2 {
+              position: relative;
+              width: 2159px;
+              height: 151px;
+
+              .frame123 {
+                display: inline-flex;
+                position: absolute;
+                top: 0;
+                left: 0;
+                flex-wrap: wrap;
+                align-content: center;
+                align-items: center;
+                column-gap: 100px;
+                width: 2159px;
+                height: 151px;
+                row-gap: 740px;
+              }
+
+              .rectangle71 {
+                display: flex;
+                position: absolute;
+                top: -7px;
+                left: 0;
+                align-items: center;
+                padding-right: 100px;
+                width: 370px;
+                height: 157px;
+                background-image: linear-gradient(
+                  90deg,
+                  #ffffff 39.79%,
+                  #ffffff00 100%
+                );
+
+                .rectangle72 {
+                  width: 270px;
+                  height: 157px;
+                  background-image: linear-gradient(
+                    90deg,
+                    #ffffff 39.79%,
+                    #ffffff00 100%
+                  );
+                }
+              }
+            }
+
+            .frame124 {
+              display: inline-flex;
+              flex-wrap: wrap;
+              align-content: center;
+              align-items: center;
+              column-gap: 100px;
+              margin-left: 91px;
+              row-gap: 740px;
+            }
+          }
+        }
+
+        .group94 {
+          position: absolute;
+          top: 21px;
+          left: 1550px;
+          width: 370px;
+          height: 157px;
+          rotate: -180deg;
+
+          .rectangle712 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 370px;
+            height: 157px;
+            background-image: linear-gradient(
+              90deg,
+              #ffffff 31.85%,
+              #ffffff00 100%
+            );
+          }
+
+          .rectangle722 {
+            position: absolute;
+            top: 0;
+            left: 50px;
+            width: 270px;
+            height: 157px;
+            background-image: linear-gradient(
+              90deg,
+              #ffffff 31.85%,
+              #ffffff00 100%
+            );
+          }
+        }
+      }
+    }
+  }
+
+  .autoWrapper5 {
+    position: relative;
+    margin-top: 876px;
+    width: 1920px;
+    height: 1078px;
+
+    .ecosystem {
+      display: flex;
+      position: absolute;
+      top: 0;
+      left: 0;
+      flex-direction: column;
+      align-items: flex-start;
+      background: #f7f7f7;
+      padding: 73px 113px 103px 151px;
+      width: 1920px;
+      height: 1078px;
+
+      .aCosystme3 {
+        margin: 0px 0px 0px 703px;
+        line-height: 43px;
+        letter-spacing: 0;
+        color: #1d1d1b;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 36px;
+        font-weight: 500;
+
+        .aCosystme {
+          letter-spacing: 0;
+          color: #1d1d1b;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 36px;
+          font-weight: 500;
+          text-transform: UPPERCASE;
+        }
+
+        .aCosystme2 {
+          letter-spacing: 0;
+          color: #1d1d1b;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 36px;
+          font-weight: 500;
+          text-transform: LOWERCASE;
+        }
+      }
+
+      .autoWrapper4 {
+        display: flex;
+        align-items: flex-start;
+        align-self: stretch;
+        margin-top: 62px;
+        padding-right: 0;
+        padding-left: 0;
+
+        .frame177 {
+          display: flex;
+          align-items: center;
+          margin-top: 548px;
+
+          .group98 {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            align-items: flex-start;
+            padding: 46px 35px 67px 362px;
+            background-image: url(../image/mo8n9sfz-qce3hlh.png);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+
+            .pilotageKpi {
+              width: 215px;
+              height: 23px;
+              letter-spacing: 0;
+              color: #1d1d1b;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 24px;
+              font-weight: 500;
+            }
+
+            .tableauxDeBordSuiviT {
+              margin: 55px 0px 0px;
+              width: 276px;
+              height: 58px;
+              letter-spacing: 0;
+              color: #1d1d1b80;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 20px;
+            }
+          }
+        }
+
+        .maskGroup {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin-left: -673px;
+          border-radius: 10px;
+          background-color: #ffffff;
+          padding: 364px 60px 63px 59px;
+          background-image: url(../image/mo8n9sfz-9ptd8x5.png);
+          background-position: center;
+          background-size: cover;
+          background-repeat: no-repeat;
+          filter: drop-shadow(0px 3px 7px #00000026);
+
+          .expertsConseil {
+            width: 216px;
+            height: 23px;
+            text-align: center;
+            letter-spacing: 0;
+            color: #1d1d1b;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            font-weight: 500;
+          }
+
+          .consultantsLogistiqu {
+            margin: 15px 0px 0px;
+            width: 277px;
+            height: 58px;
+            text-align: center;
+            letter-spacing: 0;
+            color: #1d1d1b80;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+        }
+
+        .frame180 {
+          display: flex;
+          align-items: center;
+          margin-left: 22px;
+
+          .group103 {
+            position: relative;
+            width: 534px;
+            height: 249px;
+
+            .rectangle107 {
+              position: absolute;
+              top: 1px;
+              left: 0;
+              border-radius: 10px;
+              box-shadow: 0px 3px 7px 0px #00000026;
+              background: #ffffff;
+              width: 534px;
+              height: 249px;
+            }
+
+            .maskGroup2 {
+              display: flex;
+              position: absolute;
+              top: 1px;
+              left: 0;
+              flex-direction: column;
+              align-items: flex-start;
+              padding: 43px 267px 32px 19px;
+              width: 534px;
+              height: 249px;
+              background-image: url(../image/mo8n9sfz-8s154j6.png);
+              background-position: center;
+              background-size: cover;
+              background-repeat: no-repeat;
+
+              .solutionsDigitales {
+                width: 248px;
+                height: 23px;
+                letter-spacing: 0;
+                color: #1d1d1b;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 24px;
+                font-weight: 500;
+              }
+
+              .digitalisationDesEnt {
+                margin: 94px 0px 0px;
+                width: 248px;
+                height: 57px;
+                letter-spacing: 0;
+                color: #1d1d1b80;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 16px;
+              }
+            }
+          }
+        }
+
+        .maskGroup3 {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          margin-top: 274px;
+          margin-left: -534px;
+          border-radius: 10px;
+          background-color: #ffffff;
+          padding: 77px 14px 50px 444px;
+          background-image: url(../image/mo8n9sfz-h812tz9.png);
+          background-position: center;
+          background-size: cover;
+          background-repeat: no-repeat;
+          filter: drop-shadow(0px 3px 7px #00000026);
+
+          .solutionsModulaires {
+            margin: 0px 0px 0px 49px;
+            width: 260px;
+            height: 23px;
+            letter-spacing: 0;
+            color: #1d1d1b;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            font-weight: 500;
+          }
+
+          .modulesAdaptablesSel {
+            margin: 41px 0px 0px;
+            width: 357px;
+            height: 58px;
+            letter-spacing: 0;
+            color: #1d1d1b80;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+        }
+
+        .frame178 {
+          display: flex;
+          align-items: center;
+          margin-top: 548px;
+          margin-left: -535px;
+          width: 538px;
+
+          .group97 {
+            position: relative;
+            margin-left: -20px;
+            width: 558px;
+            height: 249px;
+
+            .rectangle109 {
+              position: absolute;
+              top: 0;
+              left: 20px;
+              border-radius: 10px;
+              box-shadow: 0px 3px 7px 0px #00000026;
+              background: #ffffff;
+              width: 538px;
+              height: 249px;
+            }
+
+            .maskGroup4 {
+              display: flex;
+              position: absolute;
+              top: 0;
+              left: 20px;
+              align-items: flex-start;
+              padding: 133px 242px 58px 27px;
+              width: 538px;
+              height: 249px;
+              background-image: url(../image/mo8n9sfz-g1tw7pw.png);
+              background-position: center;
+              background-size: cover;
+              background-repeat: no-repeat;
+
+              .adoptionDeNouvellesT {
+                width: 269px;
+                height: 58px;
+                letter-spacing: 0;
+                color: #1d1d1b80;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 16px;
+              }
+            }
+
+            .innovationContinue {
+              position: absolute;
+              top: 79px;
+              left: 0;
+              width: 282px;
+              height: 23px;
+              text-align: right;
+              letter-spacing: 0;
+              color: #1d1d1b;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 24px;
+              font-weight: 500;
+            }
+          }
+        }
+
+        .frame181 {
+          display: flex;
+          align-items: center;
+          margin-left: -259px;
+          width: 679px;
+
+          .group102 {
+            position: relative;
+            width: 984px;
+            height: 249px;
+
+            .rectangle104 {
+              position: absolute;
+              top: 0;
+              left: 0;
+              border-radius: 10px;
+              box-shadow: 0px 3px 7px 0px #00000026;
+              background: #ffffff;
+              width: 679px;
+              height: 249px;
+            }
+
+            .maskGroup5 {
+              position: absolute;
+              top: 0;
+              left: 305px;
+              width: 679px;
+              height: 249px;
+            }
+
+            .prVisionDeLaDemandeO {
+              position: absolute;
+              top: 134px;
+              left: 42px;
+              width: 308px;
+              height: 58px;
+              letter-spacing: 0;
+              color: #1d1d1b80;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 16px;
+            }
+
+            .intelligenceArtifici {
+              position: absolute;
+              top: 52px;
+              left: 42px;
+              width: 286px;
+              height: 23px;
+              letter-spacing: 0;
+              color: #1d1d1b;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 24px;
+              font-weight: 500;
+            }
+          }
+        }
+
+        .maskGroup6 {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          margin-top: 274px;
+          margin-left: -395px;
+          border-radius: 10px;
+          background-color: #ffffff;
+          padding: 360px 29px 64px 30px;
+          background-image: url(https://via.placeholder.com/395x523);
+          background-position: center;
+          background-size: cover;
+          background-repeat: no-repeat;
+          filter: drop-shadow(0px 3px 7px #00000026);
+
+          .partenairesTechnolog {
+            width: 336px;
+            height: 23px;
+            text-align: center;
+            letter-spacing: 0;
+            color: #1d1d1b;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            font-weight: 500;
+          }
+
+          .fournisseursWmstmser {
+            margin: 18px 0px 0px 21px;
+            width: 277px;
+            height: 58px;
+            text-align: center;
+            letter-spacing: 0;
+            color: #1d1d1b80;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+        }
+      }
+    }
+
+    .useCasesHome {
+      position: absolute;
+      right: -50px;
+      bottom: -911px;
+      width: 1970px;
+      height: 968px;
+
+      .rectangle8 {
+        display: flex;
+        position: absolute;
+        top: 57px;
+        left: 0;
+        align-items: flex-start;
+        justify-content: space-between;
+        background: #1d1d1b;
+        padding: 61px 120px 514px 508px;
+        width: 1920px;
+        height: 728px;
+
+        .frame91 {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+
+          .useCases {
+            flex-shrink: 0;
+            align-self: stretch;
+            text-align: center;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 36px;
+            font-weight: 500;
+          }
+
+          .desSolutionsInnovant {
+            flex-shrink: 0;
+            margin: -9px 0px 0px;
+            width: 811px;
+            text-align: center;
+            letter-spacing: 0;
+            color: #c8c3c4;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 20px;
+          }
+        }
+
+        .component37 {
+          display: inline-flex;
+          align-items: center;
+          column-gap: 17px;
+          margin-top: 125px;
+        }
+      }
+
+      .frame63 {
+        display: flex;
+        position: absolute;
+        top: 294px;
+        left: 0;
+        align-items: center;
+        column-gap: 30px;
+        padding-right: 120px;
+        padding-left: 120px;
+        width: 1970px;
+        height: 643px;
+        overflow-x: auto;
+
+        .card {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          box-shadow: 0px 10px 15px 0px #00000040;
+
+          .rectangle20 {
+            position: relative;
+            outline-width: 1px;
+            outline-style: solid;
+            outline-color: #c8c3c4;
+            border-radius: 10px;
+            background: #1d1d1b;
+            width: 540px;
+            height: 560px;
+
+            .a1769462174924019Bfc {
+              position: absolute;
+              top: 0;
+              left: 0;
+              border-radius: 10px;
+              width: 540px;
+              height: 436px;
+            }
+
+            .rectangle21 {
+              display: flex;
+              position: absolute;
+              top: 0;
+              left: 0;
+              flex-direction: column;
+              align-items: center;
+              border-radius: 10px;
+              padding: 331px 33px 63px 32px;
+              width: 540px;
+              height: 560px;
+              background-image: linear-gradient(
+                180deg,
+                #1d1d1b00 46.63%,
+                #1d1d1b 67.31%
+              );
+
+              .cOnsulting {
+                width: 475px;
+                height: 30px;
+                letter-spacing: 0;
+                color: #ffffff;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 30px;
+                font-weight: 700;
+              }
+
+              .stratGieEtOptimisati {
+                margin: 12px 0px 0px;
+                width: 475px;
+                height: 26px;
+                letter-spacing: 0;
+                color: #ffcd0e;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 26px;
+                font-style: italic;
+              }
+
+              .isSimplyDummyTextOfT {
+                margin: 12px 0px 0px;
+                width: 475px;
+                height: 87px;
+                text-align: justify;
+                letter-spacing: 0;
+                color: #ffffff80;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 22px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .frame198 {
+      display: flex;
+      position: absolute;
+      top: -873px;
+      left: 0;
+      flex-direction: column;
+      align-items: center;
+      background: #ffffff;
+      padding-top: 71px;
+      width: 1920px;
+      height: 874px;
+      overflow: hidden;
+
+      .nosServices {
+        width: 904px;
+        text-align: center;
+        letter-spacing: 0;
+        color: #1d1d1b;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 36px;
+        font-weight: 500;
+      }
+
+      .analyseOptimisationE {
+        margin: 13px 0px 0px;
+        width: 811px;
+        text-align: center;
+        letter-spacing: 0;
+        color: #c8c3c4;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 20px;
+      }
+
+      .rectangle143 {
+        display: flex;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        margin-top: 155px;
+        background: #1d1d1b;
+        padding: 1px 294px 1px 120px;
+        min-width: 1920px;
+        height: 568px;
+
+        .maskGroup7 {
+          width: 825px;
+          height: 566px;
+        }
+
+        .frame200 {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          row-gap: 41px;
+
+          .cOnsulting2 {
+            flex-shrink: 0;
+            align-self: stretch;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #f7f7f7;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 36px;
+            font-weight: 700;
+          }
+
+          .stratGieEtOptimisati2 {
+            flex-shrink: 0;
+            align-self: stretch;
+            width: 509px;
+            height: 30px;
+            letter-spacing: 0;
+            color: #ffcd0e;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 26px;
+            font-style: italic;
+          }
+
+          .optimisezVosOpRation {
+            flex-shrink: 0;
+            align-self: stretch;
+            width: 509px;
+            height: 78px;
+            text-align: justify;
+            letter-spacing: 0;
+            color: #f7f7f7;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 22px;
+          }
+
+          .frame196 {
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+            align-items: flex-start;
+            align-self: stretch;
+            margin-right: 148px;
+            row-gap: 11px;
+
+            .pragmatiqueTerrainAv {
+              flex-shrink: 0;
+              line-height: 24px;
+              letter-spacing: 0;
+              color: #c8c3c4;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 20px;
+            }
+
+            .frame {
+              flex-shrink: 0;
+              width: 23px;
+              height: 23px;
+              overflow: hidden;
+            }
+
+            .frame193 {
+              display: flex;
+              flex-shrink: 0;
+              align-items: center;
+              align-self: stretch;
+              column-gap: 7px;
+            }
+
+            .frame194 {
+              display: inline-flex;
+              flex-shrink: 0;
+              align-items: center;
+              align-self: stretch;
+              column-gap: 7px;
+              margin-right: 81px;
+            }
+
+            .frame195 {
+              display: inline-flex;
+              flex-shrink: 0;
+              align-items: center;
+              align-self: stretch;
+              column-gap: 7px;
+              margin-right: 108px;
+            }
+          }
+
+          .enSavoirPlus4 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 17px;
+            margin-right: 343px;
+
+            .enSavoirPlus3 {
+              flex-shrink: 0;
+              line-height: 24px;
+              letter-spacing: 0;
+              color: #ffcd0e;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 20px;
+            }
+          }
+        }
+      }
+
+      .group129 {
+        display: flex;
+        position: absolute;
+        top: 190px;
+        left: 525px;
+        align-items: flex-start;
+        justify-content: space-between;
+        border-radius: 23px 23px 0px 0px;
+        background: #ffffff;
+        padding: 14px 24px 45px 23px;
+        width: 872px;
+        height: 129px;
+
+        .a3Pl {
+          line-height: 26px;
+          letter-spacing: 0;
+          color: #1d1d1b80;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 22px;
+          font-weight: 500;
+        }
+
+        .rectangle150 {
+          display: flex;
+          align-items: center;
+          border-radius: 10px;
+          box-shadow: 0px 2px 5px 0px #00000026;
+          background: #ffcd0e;
+          padding: 22px 69px 22px 70px;
+
+          .consulting {
+            line-height: 26px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 22px;
+            font-weight: 500;
+          }
+        }
+
+        .rectangle146 {
+          display: flex;
+          align-items: center;
+          border-radius: 10px;
+          box-shadow: 0px 2px 5px 0px #00000026;
+          background: #c8c3c44d;
+          padding: 22px 107px 22px 106px;
+        }
+
+        .rectangle149 {
+          display: flex;
+          align-items: center;
+          border-radius: 10px;
+          box-shadow: 0px 2px 5px 0px #00000026;
+          background: #c8c3c44d;
+          padding: 22px 66px;
+        }
+      }
+    }
+  }
+
+  .qA {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    margin: 934px 320px 0px;
+    border-radius: 10px;
+    background: #ffffff;
+    padding: 80px 224px 0px;
+    height: 863px;
+    row-gap: 64px;
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      row-gap: 16px;
+
+      .questionsFrQuentes {
+        flex-shrink: 0;
+        align-self: stretch;
+        padding: 0px 0px 0px 227px;
+        width: 832px;
+        height: 40px;
+        line-height: 40px;
+        letter-spacing: 0;
+        color: #1d1d1b;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 36px;
+        font-weight: 500;
+      }
+
+      .paragraph {
+        display: flex;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        padding: 0px 188px 1px 187px;
+        height: 28px;
+
+        .trouvezRapidementLes {
+          margin: -1px 0px 0px;
+          line-height: 28px;
+          letter-spacing: 0;
+          color: #c8c3c4;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 20px;
+        }
+      }
+    }
+
+    .container2 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      row-gap: 16px;
+
+      .icon {
+        flex-shrink: 0;
+        width: 20px;
+        height: 20px;
+        overflow: hidden;
+      }
+
+      .commentSeDRouleUnPre {
+        margin: -2px 0px 0px;
+        line-height: 24px;
+        letter-spacing: 0;
+        color: #1d1d1b;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 18px;
+        font-weight: 500;
+      }
+
+      .button2 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding: 1px 24px 0px;
+        height: 66px;
+
+        .text {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 341px;
+          height: 24px;
+        }
+      }
+
+      .button3 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding: 1px 24px 0px;
+        height: 66px;
+
+        .text2 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 391px;
+          height: 24px;
+        }
+      }
+
+      .button4 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding-right: 24px;
+        padding-left: 24px;
+        height: 66px;
+
+        .text3 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 302px;
+          height: 24px;
+        }
+      }
+
+      .button5 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding-right: 24px;
+        padding-left: 24px;
+        height: 66px;
+
+        .text4 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 246px;
+          height: 24px;
+        }
+      }
+
+      .button6 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding: 1px 24px 0px;
+        height: 66px;
+
+        .text5 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 297px;
+          height: 24px;
+        }
+      }
+
+      .button7 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding: 1px 24px 0px;
+        height: 66px;
+
+        .text6 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 315px;
+          height: 24px;
+        }
+      }
+
+      .button8 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        justify-content: space-between;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding: 1px 24px 0px;
+        height: 66px;
+
+        .text7 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 2px;
+          width: 424px;
+          height: 24px;
+        }
+      }
+    }
+  }
+
+  .frame121 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    justify-content: center;
+    margin-top: 101px;
+    background: #ffcd0e;
+    padding-right: 544px;
+    padding-left: 544px;
+    height: 311px;
+    row-gap: 24px;
+
+    .heading2 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      padding: 0px 112px 3px 113px;
+      height: 40px;
+
+      .prTOptimiserVotreLog {
+        margin: -3px 0px 0px;
+        line-height: 40px;
+        letter-spacing: 0;
+        color: #f7f7f7;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+      }
+    }
+
+    .paragraph2 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      padding-right: 22px;
+      padding-left: 21px;
+
+      .contactezNosQuipesPo {
+        width: 789px;
+        text-align: center;
+        line-height: 28px;
+        letter-spacing: 0;
+        color: #f7f7f7;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 20px;
+      }
+    }
+
+    .secondaryButton2 {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      justify-content: center;
+      column-gap: 10px;
+      margin-right: 326px;
+      margin-left: 326px;
+      border: 1px solid #ffffff;
+      border-radius: 10px;
+      padding: 15px 19px;
+
+      .cTa {
+        flex-shrink: 0;
+        line-height: 28px;
+        letter-spacing: 0;
+        color: #ffffff;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 18px;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    background: #1d1d1b;
+    padding: 95px 119px 47px 120px;
+
+    .frame138 {
+      display: flex;
+      flex-wrap: wrap;
+      align-content: flex-start;
+      align-items: flex-start;
+      align-self: stretch;
+      column-gap: 101px;
+      margin-left: 1px;
+
+      .component8 {
+        flex-shrink: 0;
+        width: 36px;
+        height: 36px;
+      }
+
+      .frame203 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        justify-content: flex-end;
+
+        .frame78 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-end;
+          align-self: stretch;
+
+          .lightLogo2 {
+            flex-shrink: 0;
+            width: 397px;
+            height: 125px;
+            overflow: hidden;
+          }
+
+          .expertEnSolutionsLog {
+            flex-shrink: 0;
+            align-self: stretch;
+            width: 398px;
+            height: 106px;
+            text-align: justify;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 16px;
+          }
+        }
+
+        .frame46 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          width: 109px;
+
+          .frame45 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            padding: 10px 20px 10px 0px;
+
+            .component10 {
+              width: 36px;
+              height: 36px;
+            }
+          }
+        }
+      }
+
+      .frame204 {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: flex-start;
+        column-gap: 101px;
+        padding-top: 24px;
+        padding-bottom: 24px;
+
+        .navigation {
+          flex-shrink: 0;
+          align-self: stretch;
+          line-height: 24px;
+          letter-spacing: 0;
+          color: #ffffff;
+          font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 24px;
+          font-weight: 700;
+        }
+
+        .frame53 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          padding-bottom: 41px;
+          width: 683px;
+
+          .frame56 {
+            display: flex;
+            flex-grow: 1;
+            align-items: flex-start;
+            margin-right: -427px;
+            padding-right: 491px;
+            height: 244px;
+
+            .frame43 {
+              display: flex;
+              flex-direction: column;
+              align-items: flex-start;
+
+              .frame42 {
+                display: flex;
+                flex-direction: column;
+                flex-shrink: 0;
+                align-items: flex-start;
+                align-self: stretch;
+                margin-right: 5px;
+
+                .menuItem4 {
+                  flex-shrink: 0;
+                  align-self: stretch;
+                  padding: 16px 0px;
+                  line-height: 24px;
+                  letter-spacing: 0;
+                  color: #ffffff;
+                  font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                  font-size: 20px;
+                }
+
+                .menuItem5 {
+                  flex-shrink: 0;
+                  align-self: stretch;
+                  margin: -15px 0px 0px;
+                  padding: 16px 0px;
+                  line-height: 24px;
+                  letter-spacing: 0;
+                  color: #ffffff;
+                  font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                  font-size: 20px;
+                }
+              }
+            }
+
+            .autoWrapper6 {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              align-self: stretch;
+              margin-left: 141px;
+
+              .layer1 {
+                flex-shrink: 0;
+                width: 36px;
+                height: 36px;
+                overflow: hidden;
+              }
+
+              .menuItem6 {
+                flex-shrink: 0;
+                line-height: 24px;
+                letter-spacing: 0;
+                color: #ffffff;
+                font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                font-size: 20px;
+              }
+
+              .frame55 {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                align-self: stretch;
+
+                .contact {
+                  width: 139px;
+                  height: 24px;
+                  line-height: 24px;
+                  letter-spacing: 0;
+                  color: #ffffff;
+                  font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                  font-size: 24px;
+                  font-weight: 700;
+                }
+
+                .frame54 {
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-start;
+                  align-self: stretch;
+                  padding-right: 65px;
+
+                  .frame48 {
+                    display: inline-flex;
+                    align-items: center;
+                    align-self: stretch;
+                    column-gap: 17px;
+                    margin-right: 44px;
+
+                    .footerItem {
+                      display: flex;
+                      flex-shrink: 0;
+                      align-items: center;
+                      column-gap: 10px;
+                      padding-top: 16px;
+                      padding-bottom: 16px;
+                      width: 173px;
+                    }
+                  }
+
+                  .frame49 {
+                    display: inline-flex;
+                    align-items: center;
+                    align-self: stretch;
+                    column-gap: 17px;
+
+                    .menuItem7 {
+                      flex-shrink: 0;
+                      padding: 16px 0px;
+                      width: 217px;
+                      text-align: center;
+                      line-height: 24px;
+                      letter-spacing: 0;
+                      color: #ffffff;
+                      font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                      font-size: 20px;
+                    }
+                  }
+
+                  .frame51 {
+                    display: inline-flex;
+                    align-items: center;
+                    align-self: stretch;
+                    column-gap: 17px;
+
+                    .footerItem2 {
+                      display: flex;
+                      flex-shrink: 0;
+                      align-items: center;
+                      column-gap: 10px;
+                      padding-top: 16px;
+                      padding-bottom: 16px;
+                      width: 217px;
+                    }
+                  }
+                }
+              }
+
+              .frame50 {
+                display: inline-flex;
+                align-items: flex-start;
+                align-self: stretch;
+                justify-content: center;
+                column-gap: 17px;
+                margin-top: 9px;
+
+                .footerItem3 {
+                  display: flex;
+                  flex-shrink: 0;
+                  align-items: center;
+                  column-gap: 10px;
+                  padding-top: 16px;
+                  padding-bottom: 16px;
+                  width: 282px;
+                  height: 51px;
+                }
+              }
+            }
+          }
+        }
+
+        .frame76 {
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          row-gap: 17px;
+
+          .inscrivezVousNotreNe {
+            flex-shrink: 0;
+            align-self: stretch;
+            width: 397px;
+            height: 56px;
+            text-align: justify;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 16px;
+          }
+
+          .component23 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 10px;
+            border: 1px solid #c8c3c4;
+            border-radius: 10px;
+            background: #d9d9d980;
+            padding: 15px 19px;
+
+            .ecrireVotreEmail {
+              flex-shrink: 0;
+              line-height: 24px;
+              letter-spacing: 0;
+              color: #c8c3c4;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 20px;
+              font-weight: 300;
+              font-style: italic;
+            }
+          }
+
+          .secondaryButton3 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            justify-content: center;
+            column-gap: 10px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 4px 0px #00000040;
+            background: #ffcd0e;
+            padding: 16px 154px;
+
+            .cTa2 {
+              flex-shrink: 0;
+              line-height: 24px;
+              letter-spacing: 0;
+              color: #1d1d1b;
+              font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 20px;
+            }
+          }
+        }
+      }
+    }
+
+    .container3 {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-top: 1px;
+      border-width: 1px 0px 0px;
+      border-style: solid;
+      border-color: #1e2939;
+      padding-top: 32px;
+      width: 1680px;
+      height: 14px;
+    }
+
+    .autoWrapper7 {
+      display: flex;
+      align-items: center;
+      align-self: stretch;
+      justify-content: space-between;
+      margin-top: 7px;
+      padding-right: 466px;
+      padding-left: 384px;
+
+      .menuItem8 {
+        padding: 18px 20px;
+        line-height: 21px;
+        letter-spacing: 0;
+        color: #c8c3c4;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 18px;
+      }
+
+      .aNomDeLEntreprise202 {
+        line-height: 20px;
+        letter-spacing: 0;
+        color: #c8c3c4;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 18px;
+      }
+
+      .menuItem9 {
+        padding: 16px 20px;
+        line-height: 21px;
+        letter-spacing: 0;
+        color: #c8c3c4;
+        font-family: Rubik, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 18px;
+      }
+    }
+  }
+}

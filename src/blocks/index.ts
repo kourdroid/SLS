@@ -1,0 +1,50 @@
+export { HeroBlock } from './HeroBlock'
+export { PartnersBlock } from './PartnersBlock'
+export { CompanyShowcaseBlock } from './CompanyShowcaseBlock'
+export { ServicesGridBlock } from './ServicesGridBlock'
+export { EcosystemBlock } from './EcosystemBlock'
+export { TestimonialsBlock } from './TestimonialsBlock'
+export { FAQBlock } from './FAQBlock'
+export { CtaBannerBlock } from './CtaBannerBlock'
+export { ContentBlock } from './ContentBlock'
+export { WhySectionBlock } from './WhySectionBlock'
+export { DomainsBlock } from './DomainsBlock'
+export { MethodologyBlock } from './MethodologyBlock'
+export { FormBlock } from './FormBlock'
+export { TimelineBlock } from './TimelineBlock'
+export { StatsBlock } from './StatsBlock'
+
+import { HeroBlock } from './HeroBlock'
+import { PartnersBlock } from './PartnersBlock'
+import { CompanyShowcaseBlock } from './CompanyShowcaseBlock'
+import { ServicesGridBlock } from './ServicesGridBlock'
+import { EcosystemBlock } from './EcosystemBlock'
+import { TestimonialsBlock } from './TestimonialsBlock'
+import { FAQBlock } from './FAQBlock'
+import { CtaBannerBlock } from './CtaBannerBlock'
+import { ContentBlock } from './ContentBlock'
+import { WhySectionBlock } from './WhySectionBlock'
+import { DomainsBlock } from './DomainsBlock'
+import { MethodologyBlock } from './MethodologyBlock'
+import { FormBlock } from './FormBlock'
+import { TimelineBlock } from './TimelineBlock'
+import { StatsBlock } from './StatsBlock'
+
+/** All block configs registered in the Pages collection layout field */
+export const allBlocks = [
+  HeroBlock,
+  PartnersBlock,
+  CompanyShowcaseBlock,
+  ServicesGridBlock,
+  EcosystemBlock,
+  TestimonialsBlock,
+  FAQBlock,
+  CtaBannerBlock,
+  ContentBlock,
+  WhySectionBlock,
+  DomainsBlock,
+  MethodologyBlock,
+  FormBlock,
+  TimelineBlock,
+  StatsBlock,
+] as const

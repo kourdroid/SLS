@@ -4,10 +4,13 @@ import { OurAdn } from '@/components/apropos/OurAdn';
 import { Timeline } from '@/components/apropos/Timeline';
 import { Partners } from '@/components/Partners';
 
-export const metadata = {
-  title: 'À propos | SLS Partner',
+import { generateSeoMetadata } from '@/lib/seo/metadata'
+
+export const metadata = generateSeoMetadata({
+  title: 'À propos',
   description: 'Découvrez SLS Partner, expert en solutions logistiques et supply chain, notre mission, nos valeurs et notre histoire.',
-};
+  canonicalUrl: 'https://slspartner.ma/a-propos',
+})
 
 export default function AProposPage() {
   return (

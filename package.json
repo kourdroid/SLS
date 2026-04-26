@@ -15,11 +15,15 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
     "test": "pnpm run test:int && pnpm run test:e2e",
     "test:e2e": "cross-env NODE_OPTIONS=\"--no-deprecation --import=tsx/esm\" playwright test --config=playwright.config.ts",
-    "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
+    "test:int": "cross-env NODE_OPTIONS=--no-deprecation PAYLOAD_DROP_DATABASE=true vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.80.0",
+    "@payloadcms/email-nodemailer": "3.80.0",
+    "@payloadcms/live-preview-react": "3.80.0",
     "@payloadcms/next": "3.80.0",
+    "@payloadcms/plugin-form-builder": "^3.80.0",
+    "@payloadcms/plugin-seo": "^3.80.0",
     "@payloadcms/richtext-lexical": "3.80.0",
     "@payloadcms/ui": "3.80.0",
     "@tailwindcss/postcss": "^4.2.2",
@@ -27,6 +31,7 @@
     "dotenv": "16.4.7",
     "graphql": "^16.8.1",
     "next": "16.2.1",
+    "nodemailer": "^8.0.6",
     "payload": "3.80.0",
     "postcss": "^8.5.8",
     "react": "19.2.4",
@@ -35,9 +40,12 @@
     "tailwindcss": "^4.2.2"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.5",
+    "@payloadcms/eslint-config": "^3.28.0",
     "@playwright/test": "1.58.2",
     "@testing-library/react": "16.3.0",
     "@types/node": "22.19.9",
+    "@types/nodemailer": "^8.0.0",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "4.5.2",
