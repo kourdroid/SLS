@@ -64,6 +64,7 @@ export async function submitContactForm(
     // We store raw data in a structured way
     await payload.create({
       collection: 'form-submissions',
+      draft: true,
       data: {
         form: undefined, // form-builder will link this if a form is configured
         submissionData: [
