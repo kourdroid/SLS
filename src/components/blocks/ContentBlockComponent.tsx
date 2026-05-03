@@ -15,13 +15,17 @@ export function ContentBlockComponent(props: BlockType) {
         ].join(' ')}
       >
         {heading && (
-          <h2 className="text-3xl font-bold font-['Rubik'] text-[#1A1A1A] mb-8">{heading}</h2>
+          <h2 className="text-3xl font-bold font-['Rubik'] text-[#1A1A1A] mb-8">
+            {heading}
+          </h2>
         )}
         <div className="prose prose-lg prose-neutral max-w-none">
           {/* Note: In a real implementation, you'd use a Lexical or RichText renderer here.
               For now, we'll render the raw content or a placeholder since we haven't
               configured the lexical renderer package yet. */}
-          {content ? <div dangerouslySetInnerHTML={{ __html: JSON.stringify(content) }} /> : null}
+          {content ? (
+            <div dangerouslySetInnerHTML={{ __html: JSON.stringify(content) }} />
+          ) : null}
         </div>
       </div>
     </section>
