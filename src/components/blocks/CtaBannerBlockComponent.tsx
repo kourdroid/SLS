@@ -15,23 +15,27 @@ export function CtaBannerBlockComponent({
   description,
   primaryButtonLabel,
   primaryButtonLink,
-  secondaryButtonLabel,
+  secondaryButtonLabel, // keeping secondary button just in case though static only has one
   secondaryButtonLink,
 }: CtaBannerBlockProps) {
   return (
-    <section className="py-24 bg-[#1A1A1A] text-white">
-      <div className="max-w-[var(--container-max-width)] mx-auto px-6 lg:px-12 text-center">
-        <h2 className="text-3xl lg:text-4xl font-bold font-[&#39;Rubik&#39;] uppercase max-w-3xl mx-auto leading-tight">
+    <section className="bg-[var(--color-primary)] py-20 lg:py-24" id="cta">
+      <div className="container max-w-4xl mx-auto px-6 text-center">
+        <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-white mb-6">
           {heading}
         </h2>
+        
         {description && (
-          <p className="mt-6 text-white/60 max-w-2xl mx-auto text-lg">{description}</p>
+          <p className="text-white/90 text-[15px] md:text-base mb-10 max-w-2xl mx-auto leading-relaxed">
+            {description}
+          </p>
         )}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+        
+        <div className="flex flex-wrap items-center justify-center gap-4">
           {primaryButtonLabel && primaryButtonLink && (
-            <Link
-              href={primaryButtonLink}
-              className="px-8 py-4 bg-[var(--color-primary)] text-[#1A1A1A] font-bold rounded-md hover:bg-[var(--color-primary)]/90 transition-all text-sm"
+            <Link 
+              href={primaryButtonLink} 
+              className="inline-block px-10 py-3.5 border-2 border-white text-white font-medium text-base rounded-md hover:bg-white hover:text-[var(--color-primary)] transition-colors duration-300"
             >
               {primaryButtonLabel}
             </Link>
@@ -39,7 +43,7 @@ export function CtaBannerBlockComponent({
           {secondaryButtonLabel && secondaryButtonLink && (
             <Link
               href={secondaryButtonLink}
-              className="px-8 py-4 border-2 border-white text-white font-bold rounded-md hover:bg-white hover:text-[#1A1A1A] transition-all text-sm"
+              className="inline-block px-10 py-3.5 border-2 border-transparent bg-white text-[var(--color-primary)] font-medium text-base rounded-md hover:bg-neutral-100 transition-colors duration-300"
             >
               {secondaryButtonLabel}
             </Link>

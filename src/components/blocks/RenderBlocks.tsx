@@ -17,6 +17,7 @@ import { DomainsBlockComponent } from './DomainsBlockComponent'
 import { MethodologyBlockComponent } from './MethodologyBlockComponent'
 import { TimelineBlockComponent } from './TimelineBlockComponent'
 import { StatsBlockComponent } from './StatsBlockComponent'
+import { ContactBlockComponent } from './ContactBlockComponent'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const blockComponents: Record<string, React.ComponentType<any>> = {
@@ -34,6 +35,7 @@ const blockComponents: Record<string, React.ComponentType<any>> = {
   methodologyBlock: MethodologyBlockComponent,
   timelineBlock: TimelineBlockComponent,
   statsBlock: StatsBlockComponent,
+  contactBlock: ContactBlockComponent,
 }
 
 type Block = {

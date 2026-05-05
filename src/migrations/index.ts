@@ -1,5 +1,6 @@
 import * as migration_20260426_223357 from './20260426_223357';
 import * as migration_20260504_234315_add_media_image_sizes from './20260504_234315_add_media_image_sizes';
+import * as migration_20260505_012100_update_blocks from './20260505_012100_update_blocks';
 
 export const migrations = [
   {
@@ -11,5 +12,10 @@ export const migrations = [
     up: migration_20260504_234315_add_media_image_sizes.up,
     down: migration_20260504_234315_add_media_image_sizes.down,
     name: '20260504_234315_add_media_image_sizes'
+  },
+  {
+    up: migration_20260505_012100_update_blocks.up,
+    down: migration_20260505_012100_update_blocks.down,
+    name: '20260505_012100_update_blocks'
   },
 ];

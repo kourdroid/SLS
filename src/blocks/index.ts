@@ -13,6 +13,7 @@ export { MethodologyBlock } from './MethodologyBlock'
 export { FormBlock } from './FormBlock'
 export { TimelineBlock } from './TimelineBlock'
 export { StatsBlock } from './StatsBlock'
+export { ContactBlock } from './ContactBlock'
 
 import { HeroBlock } from './HeroBlock'
 import { PartnersBlock } from './PartnersBlock'
@@ -29,6 +30,7 @@ import { MethodologyBlock } from './MethodologyBlock'
 import { FormBlock } from './FormBlock'
 import { TimelineBlock } from './TimelineBlock'
 import { StatsBlock } from './StatsBlock'
+import { ContactBlock } from './ContactBlock'
 
 /** All block configs registered in the Pages collection layout field */
 export const allBlocks = [
@@ -47,4 +49,5 @@ export const allBlocks = [
   FormBlock,
   TimelineBlock,
   StatsBlock,
+  ContactBlock,
 ] as const

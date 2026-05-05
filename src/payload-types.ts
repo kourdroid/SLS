@@ -269,8 +269,16 @@ export interface Page {
             services?:
               | {
                   title: string;
+                  tabLabel: string;
+                  subtitle?: string | null;
                   description?: string | null;
-                  icon?: (number | null) | Media;
+                  highlights?:
+                    | {
+                        text: string;
+                        id?: string | null;
+                      }[]
+                    | null;
+                  image?: (number | null) | Media;
                   link?: string | null;
                   id?: string | null;
                 }[]
@@ -446,6 +454,25 @@ export interface Page {
             id?: string | null;
             blockName?: string | null;
             blockType: 'statsBlock';
+          }
+        | {
+            heroText?: string | null;
+            contactInfo?: {
+              heading?: string | null;
+              phone?: string | null;
+              email?: string | null;
+              officeAddress?: string | null;
+              warehouseAddress?: string | null;
+              twitterLink?: string | null;
+              linkedinLink?: string | null;
+            };
+            formSection?: {
+              heading?: string | null;
+              description?: string | null;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'contactBlock';
           }
       )[]
     | null;
@@ -884,8 +911,16 @@ export interface PagesSelect<T extends boolean = true> {
                 | T
                 | {
                     title?: T;
+                    tabLabel?: T;
+                    subtitle?: T;
                     description?: T;
-                    icon?: T;
+                    highlights?:
+                      | T
+                      | {
+                          text?: T;
+                          id?: T;
+                        };
+                    image?: T;
                     link?: T;
                     id?: T;
                   };
@@ -1054,6 +1089,30 @@ export interface PagesSelect<T extends boolean = true> {
                     id?: T;
                   };
               layout?: T;
+              id?: T;
+              blockName?: T;
+            };
+        contactBlock?:
+          | T
+          | {
+              heroText?: T;
+              contactInfo?:
+                | T
+                | {
+                    heading?: T;
+                    phone?: T;
+                    email?: T;
+                    officeAddress?: T;
+                    warehouseAddress?: T;
+                    twitterLink?: T;
+                    linkedinLink?: T;
+                  };
+              formSection?:
+                | T
+                | {
+                    heading?: T;
+                    description?: T;
+                  };
               id?: T;
               blockName?: T;
             };
