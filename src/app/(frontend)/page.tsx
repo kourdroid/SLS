@@ -19,10 +19,7 @@ async function getHomePage(): Promise<Page | null> {
     const { docs } = await payload.find({
       collection: 'pages',
       where: {
-        or: [
-          { slug: { equals: '/' } },
-          { slug: { equals: 'index' } }
-        ]
+        slug: { equals: 'home' },
       },
       depth: 2,
       limit: 1,

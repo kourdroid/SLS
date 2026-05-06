@@ -64,7 +64,7 @@ export const Pages: CollectionConfig = {
               index: true,
               label: 'Slug (URL)',
               admin: {
-                description: 'Unique URL identifier. E.g. "about" for /about. Use "/" for the home page.',
+                description: 'Unique URL identifier. E.g. "about" for /about. Use "home" for the homepage.',
               },
               hooks: {
                 beforeValidate: [

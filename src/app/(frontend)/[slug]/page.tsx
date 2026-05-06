@@ -35,7 +35,7 @@ export async function generateStaticParams() {
       select: { slug: true },
     })
     return docs
-      .filter((doc) => doc.slug && doc.slug !== '/')
+      .filter((doc) => doc.slug && doc.slug !== '/' && doc.slug !== 'home')
       .map((doc) => ({ slug: doc.slug as string }))
   } catch {
     return []
