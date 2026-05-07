@@ -15,7 +15,7 @@ export const AboutDetails = () => {
             <div className="w-full aspect-square mx-auto mb-6 rounded-md overflow-hidden bg-neutral-800 shrink-0 border border-neutral-700/50">
                {/* Grayscale filter and slight opacity to match the serious tone of the screenshot */}
                <img 
-                 src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000&auto=format&fit=crop" 
+                 src="/about/tarik.jpg" 
                  alt="Tarik Zaghloul" 
                  className="w-full h-full object-cover grayscale opacity-90 contrast-125" 
                />
