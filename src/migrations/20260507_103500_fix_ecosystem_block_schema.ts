@@ -1,0 +1,122 @@
+import { MigrateUpArgs, MigrateDownArgs, sql } from '@payloadcms/db-postgres'
+
+export async function up({ db }: MigrateUpArgs): Promise<void> {
+  // ============================================================
+  // Fix ecosystem block schema on production (Supabase).
+  //
+  // The block was refactored to rigid card group fields (card1–card7).
+  // Production DB is missing the card*_label / card*_description columns
+  // that Payload now expects, causing the admin panel to crash.
+  //
+  // This migration:
+  //   1. Adds all card text columns (ADD COLUMN IF NOT EXISTS — idempotent)
+  //   2. Drops old icon_id columns (DROP COLUMN IF EXISTS — idempotent)
+  //   3. Drops old "nodes" child tables from previous dynamic schema
+  // ============================================================
+
+  // ── LIVE table ─────────────────────────────────────────────────
+  await db.execute(sql`
+    ALTER TABLE "pages_blocks_ecosystem_block"
+      ADD COLUMN IF NOT EXISTS "card1_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card1_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card2_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card2_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card3_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card3_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card4_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card4_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card5_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card5_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card6_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card6_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card7_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card7_description" varchar;
+  `)
+
+  await db.execute(sql`
+    ALTER TABLE "pages_blocks_ecosystem_block"
+      DROP COLUMN IF EXISTS "card1_icon_id",
+      DROP COLUMN IF EXISTS "card2_icon_id",
+      DROP COLUMN IF EXISTS "card3_icon_id",
+      DROP COLUMN IF EXISTS "card4_icon_id",
+      DROP COLUMN IF EXISTS "card5_icon_id",
+      DROP COLUMN IF EXISTS "card6_icon_id",
+      DROP COLUMN IF EXISTS "card7_icon_id";
+  `)
+
+  await db.execute(sql`
+    DROP TABLE IF EXISTS "pages_blocks_ecosystem_block_nodes" CASCADE;
+  `)
+
+  // ── VERSIONED table ────────────────────────────────────────────
+  await db.execute(sql`
+    ALTER TABLE "_pages_v_blocks_ecosystem_block"
+      ADD COLUMN IF NOT EXISTS "card1_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card1_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card2_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card2_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card3_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card3_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card4_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card4_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card5_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card5_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card6_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card6_description" varchar,
+      ADD COLUMN IF NOT EXISTS "card7_label"       varchar,
+      ADD COLUMN IF NOT EXISTS "card7_description" varchar;
+  `)
+
+  await db.execute(sql`
+    ALTER TABLE "_pages_v_blocks_ecosystem_block"
+      DROP COLUMN IF EXISTS "card1_icon_id",
+      DROP COLUMN IF EXISTS "card2_icon_id",
+      DROP COLUMN IF EXISTS "card3_icon_id",
+      DROP COLUMN IF EXISTS "card4_icon_id",
+      DROP COLUMN IF EXISTS "card5_icon_id",
+      DROP COLUMN IF EXISTS "card6_icon_id",
+      DROP COLUMN IF EXISTS "card7_icon_id";
+  `)
+
+  await db.execute(sql`
+    DROP TABLE IF EXISTS "_pages_v_blocks_ecosystem_block_nodes" CASCADE;
+  `)
+}
+
+export async function down({ db }: MigrateDownArgs): Promise<void> {
+  await db.execute(sql`
+    ALTER TABLE "pages_blocks_ecosystem_block"
+      DROP COLUMN IF EXISTS "card1_label",
+      DROP COLUMN IF EXISTS "card1_description",
+      DROP COLUMN IF EXISTS "card2_label",
+      DROP COLUMN IF EXISTS "card2_description",
+      DROP COLUMN IF EXISTS "card3_label",
+      DROP COLUMN IF EXISTS "card3_description",
+      DROP COLUMN IF EXISTS "card4_label",
+      DROP COLUMN IF EXISTS "card4_description",
+      DROP COLUMN IF EXISTS "card5_label",
+      DROP COLUMN IF EXISTS "card5_description",
+      DROP COLUMN IF EXISTS "card6_label",
+      DROP COLUMN IF EXISTS "card6_description",
+      DROP COLUMN IF EXISTS "card7_label",
+      DROP COLUMN IF EXISTS "card7_description";
+  `)
+
+  await db.execute(sql`
+    ALTER TABLE "_pages_v_blocks_ecosystem_block"
+      DROP COLUMN IF EXISTS "card1_label",
+      DROP COLUMN IF EXISTS "card1_description",
+      DROP COLUMN IF EXISTS "card2_label",
+      DROP COLUMN IF EXISTS "card2_description",
+      DROP COLUMN IF EXISTS "card3_label",
+      DROP COLUMN IF EXISTS "card3_description",
+      DROP COLUMN IF EXISTS "card4_label",
+      DROP COLUMN IF EXISTS "card4_description",
+      DROP COLUMN IF EXISTS "card5_label",
+      DROP COLUMN IF EXISTS "card5_description",
+      DROP COLUMN IF EXISTS "card6_label",
+      DROP COLUMN IF EXISTS "card6_description",
+      DROP COLUMN IF EXISTS "card7_label",
+      DROP COLUMN IF EXISTS "card7_description";
+  `)
+}
