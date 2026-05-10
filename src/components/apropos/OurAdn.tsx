@@ -14,7 +14,12 @@ export const OurAdn = () => {
           <div className="flex flex-col gap-6 lg:gap-8 justify-center">
             
             {/* Mission Card */}
-            <div className="bg-white rounded-2xl p-8 md:p-12 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.02)] border border-neutral-100 flex items-center min-h-[160px]">
+            <div className="bg-white rounded-2xl p-8 md:p-12 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.02)] border border-neutral-100 flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-10 min-h-[160px]">
+              <div className="shrink-0 sm:ml-4">
+                 <svg className="w-16 h-16 text-[var(--color-primary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
+                   <path strokeLinecap="round" strokeLinejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.45c.019-.104.039-.208.06-.311m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.438 4.438 0 002.946-2.946 4.493 4.493 0 004.306-1.758q.18-.363.315-.742" />
+                 </svg>
+              </div>
               <div className="border-l-2 border-neutral-300 pl-6 md:pl-8 py-2">
                 <h4 className="font-bold text-neutral-400 mb-2 tracking-widest uppercase text-sm">MISSION</h4>
                 <p className="text-neutral-600 text-[14px] md:text-[15px] leading-relaxed max-w-sm">
