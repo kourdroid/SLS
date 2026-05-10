@@ -2,7 +2,7 @@
 
 import React, { useActionState } from 'react'
 import Link from 'next/link'
-import { submitContactForm, type ContactFormState } from '@/app/(frontend)/contact/actions'
+import { submitContactForm, type ContactFormState } from '@/app/(frontend)/actions/contact'
 
 const initialState: ContactFormState = { status: 'idle', message: '' }
 
