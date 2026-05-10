@@ -210,7 +210,7 @@ export interface Page {
   id: number;
   title: string;
   /**
-   * Unique URL identifier. E.g. "about" for /about. Use "/" for the home page.
+   * Unique URL identifier. E.g. "about" for /about. Use "home" for the homepage.
    */
   slug: string;
   layout?:
@@ -290,15 +290,55 @@ export interface Page {
         | {
             heading: string;
             description?: string | null;
-            diagramImage?: (number | null) | Media;
-            nodes?:
-              | {
-                  label: string;
-                  description?: string | null;
-                  icon?: (number | null) | Media;
-                  id?: string | null;
-                }[]
-              | null;
+            /**
+             * Contenu textuel de la carte "Card 1 — Experts & Conseil (Col 1-3, Row 1-2)" dans la grille bento.
+             */
+            card1: {
+              label: string;
+              description?: string | null;
+            };
+            /**
+             * Contenu textuel de la carte "Card 2 — Solutions Digitales (Col 4-8, Row 1)" dans la grille bento.
+             */
+            card2: {
+              label: string;
+              description?: string | null;
+            };
+            /**
+             * Contenu textuel de la carte "Card 3 — Intelligence Artificielle (Col 9-12, Row 1)" dans la grille bento.
+             */
+            card3: {
+              label: string;
+              description?: string | null;
+            };
+            /**
+             * Contenu textuel de la carte "Card 4 — Solutions Modulaires (Col 4-8, Row 2)" dans la grille bento.
+             */
+            card4: {
+              label: string;
+              description?: string | null;
+            };
+            /**
+             * Contenu textuel de la carte "Card 5 — Partenaires Technologiques (Col 9-12, Row 2-3)" dans la grille bento.
+             */
+            card5: {
+              label: string;
+              description?: string | null;
+            };
+            /**
+             * Contenu textuel de la carte "Card 6 — Pilotage & KPI (Col 1-5, Row 3)" dans la grille bento.
+             */
+            card6: {
+              label: string;
+              description?: string | null;
+            };
+            /**
+             * Contenu textuel de la carte "Card 7 — Innovation Continue (Col 6-8, Row 3)" dans la grille bento.
+             */
+            card7: {
+              label: string;
+              description?: string | null;
+            };
             id?: string | null;
             blockName?: string | null;
             blockType: 'ecosystemBlock';
@@ -473,6 +513,61 @@ export interface Page {
             id?: string | null;
             blockName?: string | null;
             blockType: 'contactBlock';
+          }
+        | {
+            heading: string;
+            ceoSection?: {
+              image?: (number | null) | Media;
+              name?: string | null;
+              title?: string | null;
+              quote?: string | null;
+            };
+            companySection?: {
+              videoThumbnail?: (number | null) | Media;
+              title?: string | null;
+              /**
+               * Séparez les paragraphes par des sauts de ligne purs.
+               */
+              description?: string | null;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'aboutDetailsBlock';
+          }
+        | {
+            heading: string;
+            mission?: {
+              text?: string | null;
+            };
+            vision?: {
+              text?: string | null;
+            };
+            valuesTitle?: string | null;
+            values?:
+              | {
+                  title: string;
+                  iconType?: ('performance' | 'innovation' | 'fiabilite' | 'proximite') | null;
+                  customIcon?: (number | null) | Media;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'ourAdnBlock';
+          }
+        | {
+            heading: string;
+            useCases?:
+              | {
+                  title: string;
+                  quote: string;
+                  image: number | Media;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'useCaseGridBlock';
           }
       )[]
     | null;
@@ -932,14 +1027,47 @@ export interface PagesSelect<T extends boolean = true> {
           | {
               heading?: T;
               description?: T;
-              diagramImage?: T;
-              nodes?:
+              card1?:
                 | T
                 | {
                     label?: T;
                     description?: T;
-                    icon?: T;
-                    id?: T;
+                  };
+              card2?:
+                | T
+                | {
+                    label?: T;
+                    description?: T;
+                  };
+              card3?:
+                | T
+                | {
+                    label?: T;
+                    description?: T;
+                  };
+              card4?:
+                | T
+                | {
+                    label?: T;
+                    description?: T;
+                  };
+              card5?:
+                | T
+                | {
+                    label?: T;
+                    description?: T;
+                  };
+              card6?:
+                | T
+                | {
+                    label?: T;
+                    description?: T;
+                  };
+              card7?:
+                | T
+                | {
+                    label?: T;
+                    description?: T;
                   };
               id?: T;
               blockName?: T;
@@ -1112,6 +1240,69 @@ export interface PagesSelect<T extends boolean = true> {
                 | {
                     heading?: T;
                     description?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        aboutDetailsBlock?:
+          | T
+          | {
+              heading?: T;
+              ceoSection?:
+                | T
+                | {
+                    image?: T;
+                    name?: T;
+                    title?: T;
+                    quote?: T;
+                  };
+              companySection?:
+                | T
+                | {
+                    videoThumbnail?: T;
+                    title?: T;
+                    description?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        ourAdnBlock?:
+          | T
+          | {
+              heading?: T;
+              mission?:
+                | T
+                | {
+                    text?: T;
+                  };
+              vision?:
+                | T
+                | {
+                    text?: T;
+                  };
+              valuesTitle?: T;
+              values?:
+                | T
+                | {
+                    title?: T;
+                    iconType?: T;
+                    customIcon?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        useCaseGridBlock?:
+          | T
+          | {
+              heading?: T;
+              useCases?:
+                | T
+                | {
+                    title?: T;
+                    quote?: T;
+                    image?: T;
+                    id?: T;
                   };
               id?: T;
               blockName?: T;

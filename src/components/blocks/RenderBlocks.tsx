@@ -18,6 +18,9 @@ import { MethodologyBlockComponent } from './MethodologyBlockComponent'
 import { TimelineBlockComponent } from './TimelineBlockComponent'
 import { StatsBlockComponent } from './StatsBlockComponent'
 import { ContactBlockComponent } from './ContactBlockComponent'
+import { AboutDetailsBlockComponent } from './AboutDetailsBlockComponent'
+import { OurAdnBlockComponent } from './OurAdnBlockComponent'
+import { UseCaseGridBlockComponent } from './UseCaseGridBlockComponent'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const blockComponents: Record<string, React.ComponentType<any>> = {
@@ -36,6 +39,9 @@ const blockComponents: Record<string, React.ComponentType<any>> = {
   timelineBlock: TimelineBlockComponent,
   statsBlock: StatsBlockComponent,
   contactBlock: ContactBlockComponent,
+  aboutDetailsBlock: AboutDetailsBlockComponent,
+  ourAdnBlock: OurAdnBlockComponent,
+  useCaseGridBlock: UseCaseGridBlockComponent,
 }
 
 type Block = {

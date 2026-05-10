@@ -3,6 +3,7 @@ import * as migration_20260504_234315_add_media_image_sizes from './20260504_234
 import * as migration_20260505_012100_update_blocks from './20260505_012100_update_blocks';
 import * as migration_20260507_095500_remove_ecosystem_icon_fields from './20260507_095500_remove_ecosystem_icon_fields';
 import * as migration_20260507_103500_fix_ecosystem_block_schema from './20260507_103500_fix_ecosystem_block_schema';
+import * as migration_20260510_120000_add_new_blocks from './20260510_120000_add_new_blocks';
 
 export const migrations = [
   {
@@ -29,5 +30,10 @@ export const migrations = [
     up: migration_20260507_103500_fix_ecosystem_block_schema.up,
     down: migration_20260507_103500_fix_ecosystem_block_schema.down,
     name: '20260507_103500_fix_ecosystem_block_schema'
+  },
+  {
+    up: migration_20260510_120000_add_new_blocks.up,
+    down: migration_20260510_120000_add_new_blocks.down,
+    name: '20260510_120000_add_new_blocks'
   },
 ];

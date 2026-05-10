@@ -14,6 +14,9 @@ export { FormBlock } from './FormBlock'
 export { TimelineBlock } from './TimelineBlock'
 export { StatsBlock } from './StatsBlock'
 export { ContactBlock } from './ContactBlock'
+export { AboutDetailsBlock } from './AboutDetailsBlock'
+export { OurAdnBlock } from './OurAdnBlock'
+export { UseCaseGridBlock } from './UseCaseGridBlock'
 
 import { HeroBlock } from './HeroBlock'
 import { PartnersBlock } from './PartnersBlock'
@@ -31,6 +34,9 @@ import { FormBlock } from './FormBlock'
 import { TimelineBlock } from './TimelineBlock'
 import { StatsBlock } from './StatsBlock'
 import { ContactBlock } from './ContactBlock'
+import { AboutDetailsBlock } from './AboutDetailsBlock'
+import { OurAdnBlock } from './OurAdnBlock'
+import { UseCaseGridBlock } from './UseCaseGridBlock'
 
 /** All block configs registered in the Pages collection layout field */
 export const allBlocks = [
@@ -50,4 +56,7 @@ export const allBlocks = [
   TimelineBlock,
   StatsBlock,
   ContactBlock,
+  AboutDetailsBlock,
+  OurAdnBlock,
+  UseCaseGridBlock,
 ] as const
