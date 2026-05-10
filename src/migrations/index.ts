@@ -5,6 +5,7 @@ import * as migration_20260507_095500_remove_ecosystem_icon_fields from './20260
 import * as migration_20260507_103500_fix_ecosystem_block_schema from './20260507_103500_fix_ecosystem_block_schema';
 import * as migration_20260510_120000_add_new_blocks from './20260510_120000_add_new_blocks';
 import * as migration_20260510_150000_add_timeline_background from './20260510_150000_add_timeline_background';
+import * as migration_20260510_163000_add_contact_image_maps from './20260510_163000_add_contact_image_maps';
 
 export const migrations = [
   {
@@ -41,5 +42,10 @@ export const migrations = [
     up: migration_20260510_150000_add_timeline_background.up,
     down: migration_20260510_150000_add_timeline_background.down,
     name: '20260510_150000_add_timeline_background'
+  },
+  {
+    up: migration_20260510_163000_add_contact_image_maps.up,
+    down: migration_20260510_163000_add_contact_image_maps.down,
+    name: '20260510_163000_add_contact_image_maps'
   },
 ];

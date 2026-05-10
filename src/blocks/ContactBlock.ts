@@ -11,6 +11,20 @@ export const ContactBlock: Block = {
       defaultValue: 'PARLONS DE VOTRE PROJET LOGISTIQUE'
     },
     {
+      name: 'heroImage',
+      type: 'upload',
+      relationTo: 'media',
+      label: 'Image de fond du héro (optionnelle)',
+    },
+    {
+      name: 'googleMapsUrl',
+      type: 'text',
+      label: 'URL d\'intégration Google Maps',
+      admin: {
+        description: 'Collez l\'URL src de l\'iframe Google Maps (ex: https://www.google.com/maps/embed?pb=...)',
+      },
+    },
+    {
       name: 'contactInfo',
       type: 'group',
       label: 'Informations de contact',

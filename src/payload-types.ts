@@ -499,6 +499,11 @@ export interface Page {
           }
         | {
             heroText?: string | null;
+            heroImage?: (number | null) | Media;
+            /**
+             * Collez l'URL src de l'iframe Google Maps (ex: https://www.google.com/maps/embed?pb=...)
+             */
+            googleMapsUrl?: string | null;
             contactInfo?: {
               heading?: string | null;
               phone?: string | null;
@@ -1228,6 +1233,8 @@ export interface PagesSelect<T extends boolean = true> {
           | T
           | {
               heroText?: T;
+              heroImage?: T;
+              googleMapsUrl?: T;
               contactInfo?:
                 | T
                 | {

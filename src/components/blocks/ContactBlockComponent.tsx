@@ -1,8 +1,12 @@
 import React from 'react'
+import Image from 'next/image'
 import { ContactForm } from '@/components/ContactForm'
+import type { Media } from '@/payload-types'
 
 export interface ContactBlockProps {
   heroText?: string | null
+  heroImage?: Media | null
+  googleMapsUrl?: string | null
   contactInfo?: {
     heading?: string | null
     phone?: string | null
@@ -18,14 +22,37 @@ export interface ContactBlockProps {
   }
 }
 
-export function ContactBlockComponent({ heroText, contactInfo, formSection }: ContactBlockProps) {
+export function ContactBlockComponent({
+  heroText,
+  heroImage,
+  googleMapsUrl,
+  contactInfo,
+  formSection,
+}: ContactBlockProps) {
+  const imageUrl =
+    heroImage && typeof heroImage === 'object' && heroImage.url ? heroImage.url : null
+
   return (
     <div className="flex flex-col min-h-screen bg-[#F7F7F7]">
       {/* Hero / Background Section */}
       <section className="relative w-full h-[550px] lg:h-[700px] flex items-start justify-center overflow-hidden bg-[#8e8e8e]">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#4A4647] via-[#9A989A] to-[#F7F7F7]"></div>
-        <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/40 to-transparent"></div>
-        <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#F7F7F7] via-[#F7F7F7]/80 to-transparent z-10"></div>
+        {/* Background: image or gradient */}
+        {imageUrl ? (
+          <Image
+            src={imageUrl}
+            alt={typeof heroImage === 'object' && heroImage?.alt ? heroImage.alt : 'Contact hero'}
+            fill
+            className="object-cover object-center"
+            priority
+          />
+        ) : (
+          <div className="absolute inset-0 bg-gradient-to-br from-[#4A4647] via-[#9A989A] to-[#F7F7F7]" />
+        )}
+
+        {/* Overlays */}
+        <div className="absolute inset-0 bg-black/30 z-[1]" />
+        <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/40 to-transparent z-[2]" />
+        <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#F7F7F7] via-[#F7F7F7]/80 to-transparent z-[2]" />
 
         <div className="container mx-auto px-4 lg:px-20 relative z-10 flex flex-col items-center pt-32 lg:pt-40">
           <h1 className="text-3xl md:text-5xl lg:text-[56px] font-bold text-white font-['Rubik'] uppercase tracking-tight text-center leading-[1.1] max-w-4xl drop-shadow-md">
@@ -35,7 +62,7 @@ export function ContactBlockComponent({ heroText, contactInfo, formSection }: Co
       </section>
 
       {/* Contact Card Section */}
-      <section className="relative z-20 -mt-[280px] lg:-mt-[360px] pb-32">
+      <section className="relative z-20 -mt-[280px] lg:-mt-[360px] pb-20">
         <div className="container mx-auto px-4 lg:px-12 xl:px-24">
           <div className="rounded-[10px] overflow-hidden shadow-[0px_20px_40px_rgba(0,0,0,0.1)] flex flex-col lg:flex-row max-w-[1100px] mx-auto bg-white">
 
@@ -45,7 +72,7 @@ export function ContactBlockComponent({ heroText, contactInfo, formSection }: Co
                 <h2 className="text-[26px] font-bold font-['Rubik'] uppercase tracking-wide">
                   {contactInfo?.heading || 'CONTACTEZ-NOUS'}
                 </h2>
-                <div className="w-[180px] h-[2px] bg-white mt-4 opacity-80"></div>
+                <div className="w-[180px] h-[2px] bg-white mt-4 opacity-80" />
               </div>
 
               <div className="flex flex-col gap-8 flex-grow">
@@ -98,9 +125,9 @@ export function ContactBlockComponent({ heroText, contactInfo, formSection }: Co
                 )}
               </div>
 
-              <div className="w-[180px] h-[1px] bg-white mt-12 mb-6 opacity-80"></div>
+              <div className="w-[180px] h-[1px] bg-white mt-12 mb-6 opacity-80" />
               <div className="flex gap-4">
-                {(contactInfo?.twitterLink || contactInfo?.linkedinLink) && (
+                {(contactInfo?.twitterLink || contactInfo?.linkedinLink) ? (
                   <>
                     {contactInfo?.twitterLink && (
                       <a href={contactInfo.twitterLink} className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#1A1A1A] hover:bg-[#FFCD0E] transition-colors shadow-sm" aria-label="Twitter / X">
@@ -113,9 +140,7 @@ export function ContactBlockComponent({ heroText, contactInfo, formSection }: Co
                       </a>
                     )}
                   </>
-                )}
-                {/* Fallback if no links are provided but they still want the icons to show */}
-                {(!contactInfo?.twitterLink && !contactInfo?.linkedinLink) && (
+                ) : (
                   <>
                     <a href="#" className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#1A1A1A] hover:bg-[#FFCD0E] transition-colors shadow-sm" aria-label="Twitter / X">
                       <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
@@ -143,6 +168,25 @@ export function ContactBlockComponent({ heroText, contactInfo, formSection }: Co
           </div>
         </div>
       </section>
+
+      {/* Google Maps Section */}
+      {googleMapsUrl && (
+        <section className="w-full pb-0">
+          <div className="relative w-full h-[420px] lg:h-[500px] overflow-hidden">
+            <iframe
+              src={googleMapsUrl}
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Notre localisation"
+              className="absolute inset-0 w-full h-full"
+            />
+          </div>
+        </section>
+      )}
     </div>
   )
 }
