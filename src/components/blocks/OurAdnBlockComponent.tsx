@@ -54,9 +54,7 @@ export function OurAdnBlockComponent({ heading, mission, vision, valuesTitle, va
             {/* Mission Card */}
             <div className="bg-white rounded-2xl p-8 md:p-12 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.02)] border border-neutral-100 flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-10 min-h-[160px]">
               <div className="shrink-0 sm:ml-4">
-                 <svg className="w-16 h-16 text-[var(--color-primary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
-                   <path strokeLinecap="round" strokeLinejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.45c.019-.104.039-.208.06-.311m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.438 4.438 0 002.946-2.946 4.493 4.493 0 004.306-1.758q.18-.363.315-.742" />
-                 </svg>
+                 <Image src="/about/dna/mission.svg" alt="Mission" width={64} height={64} className="w-16 h-16 object-contain" />
               </div>
               <div className="border-l-2 border-neutral-300 pl-6 md:pl-8 py-2">
                 <h4 className="font-bold text-neutral-400 mb-2 tracking-widest uppercase text-sm">MISSION</h4>
@@ -69,9 +67,7 @@ export function OurAdnBlockComponent({ heading, mission, vision, valuesTitle, va
             {/* Vision Card */}
             <div className="bg-white rounded-2xl p-8 md:p-12 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.02)] border border-neutral-100 flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-10 min-h-[160px]">
               <div className="shrink-0 sm:ml-4">
-                 <svg className="w-16 h-16 text-[var(--color-primary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
-                   <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-                 </svg>
+                 <Image src="/about/dna/vision.svg" alt="Vision" width={64} height={64} className="w-16 h-16 object-contain" />
               </div>
               <div className="border-l-2 border-neutral-300 pl-6 md:pl-8 py-2">
                 <h4 className="font-bold text-neutral-400 mb-2 tracking-widest uppercase text-sm">VISION</h4>
@@ -85,9 +81,12 @@ export function OurAdnBlockComponent({ heading, mission, vision, valuesTitle, va
 
           {/* Right Column: Valeurs */}
           <div className="bg-[#1A1A1A] rounded-[2rem] p-12 lg:p-16 flex flex-col justify-center text-center text-white shadow-lg h-full min-h-[380px]">
-            <h4 className="font-bold text-[22px] mb-16 uppercase tracking-wider">
-              {valuesTitle || 'VALEURS'}
-            </h4>
+            <div className="flex flex-col items-center mb-16 gap-4">
+              <Image src="/about/dna/values.svg" alt="Valeurs" width={64} height={64} className="w-16 h-16 object-contain" />
+              <h4 className="font-bold text-[22px] uppercase tracking-wider">
+                {valuesTitle || 'VALEURS'}
+              </h4>
+            </div>
             
             {values && values.length > 0 && (
               <div className="grid grid-cols-2 gap-y-16 gap-x-8 max-w-sm mx-auto w-full">

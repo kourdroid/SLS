@@ -468,6 +468,8 @@ export interface Page {
         | {
             heading: string;
             subheading?: string | null;
+            backgroundImage?: (number | null) | Media;
+            backgroundOpacity?: number | null;
             events?:
               | {
                   year: string;
@@ -1193,6 +1195,8 @@ export interface PagesSelect<T extends boolean = true> {
           | {
               heading?: T;
               subheading?: T;
+              backgroundImage?: T;
+              backgroundOpacity?: T;
               events?:
                 | T
                 | {
