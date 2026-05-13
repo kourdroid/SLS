@@ -35,7 +35,7 @@ export const Hero = () => {
           <div className="flex flex-wrap items-center gap-4">
             <Button 
                href="/contact" 
-               className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg"
+               className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0"
             >
               Demander un accompagnement
             </Button>
