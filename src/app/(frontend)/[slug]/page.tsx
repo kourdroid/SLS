@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { RenderBlocks } from '@/components/blocks/RenderBlocks'
 import type { Page } from '@/payload-types'
+import { generateSeoMetadata } from '@/lib/seo/metadata'
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -42,34 +43,25 @@ export async function generateStaticParams() {
   }
 }
 
+// SEO optimization: Using generateSeoMetadata ensures consistent metadata structure (OpenGraph, Twitter)
+// and providing a canonical URL prevents duplicate content issues in search engines.
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const page = await getPage(slug)
 
   if (!page) return { title: 'Page introuvable | SLS Partner' }
 
-  const meta = page.meta as { title?: string; description?: string; noIndex?: boolean } | undefined
+  const meta = page.meta as { title?: string; description?: string; noIndex?: boolean; image?: { url: string } } | undefined
   const baseUrl = process.env.NEXT_PUBLIC_SERVER_URL ?? 'https://slspartner.ma'
   const canonical = `${baseUrl}/${slug}`
 
-  return {
-    title: meta?.title ? `${meta.title} | SLS Partner` : `${page.title} | SLS Partner`,
-    description: meta?.description ?? '',
-    robots: meta?.noIndex ? { index: false, follow: false } : { index: true, follow: true },
-    alternates: { canonical },
-    openGraph: {
-      type: 'website',
-      url: canonical,
-      title: meta?.title ?? page.title,
-      description: meta?.description ?? '',
-      siteName: 'SLS Partner',
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: meta?.title ?? page.title,
-      description: meta?.description ?? '',
-    },
-  }
+  return generateSeoMetadata({
+    title: meta?.title ?? page.title,
+    description: meta?.description ?? undefined,
+    image: meta?.image?.url ?? undefined,
+    noIndex: meta?.noIndex ?? false,
+    canonicalUrl: canonical,
+  })
 }
 
 import { RefreshRouteOnSave } from '@/components/RefreshRouteOnSave';
