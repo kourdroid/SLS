@@ -1,11 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { generateSeoMetadata } from '@/lib/seo/metadata'
 
-export const metadata: Metadata = {
-  title: 'Mentions Légales | SLS Partner',
+// SEO optimization: Using generateSeoMetadata ensures consistent metadata structure (OpenGraph, Twitter)
+// and providing a canonical URL prevents duplicate content issues in search engines.
+export const metadata: Metadata = generateSeoMetadata({
+  title: 'Mentions Légales',
   description: 'Mentions légales de SLS Partner, cabinet de conseil en logistique et supply chain.',
-  robots: { index: false, follow: false },
-}
+  canonicalUrl: 'https://slspartner.ma/mentions-legales',
+  noIndex: true,
+})
 
 export default function MentionsLegalesPage() {
   return (
