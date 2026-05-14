@@ -73,7 +73,7 @@ export function HeroBlockComponent({ heading, subtitle, backgroundImage, ctaButt
                   <Link
                     key={i}
                     href={btn.link}
-                    className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg inline-block"
+                    className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 inline-block"
                   >
                     {btn.label}
                   </Link>
