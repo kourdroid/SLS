@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { cache } from 'react'
 import Link from 'next/link'
 import { getPayload } from 'payload'
 import config from '@payload-config'
@@ -40,7 +40,9 @@ const fallbackFooter = {
   copyright: "SLS Partner © 2026 — Tous droits réservés."
 }
 
-async function getFooterData(): Promise<typeof fallbackFooter> {
+// ⚡ Bolt: Cache the footer fetch to deduplicate Payload database queries
+// across a single request cycle (e.g. if multiple components need footer data)
+const getFooterData = cache(async function getFooterData(): Promise<typeof fallbackFooter> {
   try {
     const payload = await getPayload({ config })
     const footer = await payload.findGlobal({ slug: 'footer', depth: 1 }) as FooterType
@@ -62,7 +64,7 @@ async function getFooterData(): Promise<typeof fallbackFooter> {
   } catch {
     return fallbackFooter
   }
-}
+})
 
 export async function Footer() {
   const data = await getFooterData()
