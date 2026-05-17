@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { cache } from 'react'
 import Link from 'next/link'
 import { getPayload } from 'payload'
 import config from '@payload-config'
@@ -33,7 +33,7 @@ const fallbackLinks = [
 ]
 const fallbackCta = { label: 'Contact', link: '/contact' }
 
-async function getHeader(): Promise<{ navLinks: typeof fallbackLinks; cta: typeof fallbackCta }> {
+const getHeader = cache(async function getHeader(): Promise<{ navLinks: typeof fallbackLinks; cta: typeof fallbackCta }> {
   try {
     const payload = await getPayload({ config })
     const header = await payload.findGlobal({ slug: 'header', depth: 1 }) as HeaderType
@@ -44,7 +44,7 @@ async function getHeader(): Promise<{ navLinks: typeof fallbackLinks; cta: typeo
   } catch {
     return { navLinks: fallbackLinks, cta: fallbackCta }
   }
-}
+})
 
 export async function Navbar() {
   const { navLinks, cta } = await getHeader()
