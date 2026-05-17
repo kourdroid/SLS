@@ -1,5 +1,5 @@
-import React from 'react';
 import Link from 'next/link';
+import React from 'react';
 
 export const HeroApropos = () => {
   return (
@@ -9,9 +9,9 @@ export const HeroApropos = () => {
         {/* We use a dark gradient from top to bottom that smoothly fades out to white to match the screenshot */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#1A1A1A] via-[#1A1A1A]/90 to-white z-10" />
         <img 
-          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c80a30?q=80&w=2070&auto=format&fit=crop" 
-          className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-50 z-0" 
           alt="Warehouse background" 
+          className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-50 z-0"
+          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c80a30?q=80&w=2070&auto=format&fit=crop"
         />
       </div>
       
@@ -25,8 +25,8 @@ export const HeroApropos = () => {
             Nous accompagnons les entreprises dans la gestion, l'optimisation et le pilotage de l'ensemble logistique de bout en bout. Performance, fiabilité et innovation au service de votre compétitivité.
           </p>
           <Link 
+            className="inline-block bg-[var(--color-primary)] text-[var(--color-stone-900)] px-8 py-3.5 rounded-md font-semibold text-[15px] hover:bg-[#FFCD0E]/90 transition-colors shadow-sm"
             href="/contact"
-            className="inline-block bg-[var(--color-primary)] text-white px-8 py-3.5 rounded-md font-semibold text-[15px] hover:bg-[#FFCD0E]/90 transition-colors shadow-sm"
           >
             Contactez-nous
           </Link>

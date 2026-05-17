@@ -1,17 +1,17 @@
-import React from 'react'
 import Link from 'next/link'
+import React from 'react'
 
-type MediaObject = { url?: string | null; alt?: string; width?: number; height?: number }
-type CtaButton = { label: string; link: string; variant?: 'primary' | 'outline' }
+type MediaObject = { alt?: string; height?: number; url?: null | string; width?: number }
+type CtaButton = { label: string; link: string; variant?: 'outline' | 'primary' }
 
 interface HeroBlockProps {
-  heading: string
-  subtitle?: string | null
   backgroundImage?: MediaObject | null
   ctaButtons?: CtaButton[] | null
+  heading: string
+  subtitle?: null | string
 }
 
-export function HeroBlockComponent({ heading, subtitle, backgroundImage, ctaButtons }: HeroBlockProps) {
+export function HeroBlockComponent({ backgroundImage, ctaButtons, heading, subtitle }: HeroBlockProps) {
   const bgImageUrl = backgroundImage?.url || 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop'
   
   const formattedHeading = heading.split('\n').map((line, i) => (
@@ -63,17 +63,17 @@ export function HeroBlockComponent({ heading, subtitle, backgroundImage, ctaButt
               {ctaButtons.map((btn, i) =>
                 btn.variant === 'outline' ? (
                   <Link
-                    key={i}
-                    href={btn.link}
                     className="bg-transparent border border-white text-white hover:bg-white/10 font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base inline-block"
+                    href={btn.link}
+                    key={i}
                   >
                     {btn.label}
                   </Link>
                 ) : (
                   <Link
-                    key={i}
+                    className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[var(--color-stone-900)] font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 inline-block"
                     href={btn.link}
-                    className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 inline-block"
+                    key={i}
                   >
                     {btn.label}
                   </Link>

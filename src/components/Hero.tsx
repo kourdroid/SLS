@@ -1,4 +1,5 @@
 import React from 'react';
+
 import { Button } from './Button';
 
 export const Hero = () => {
@@ -34,15 +35,15 @@ export const Hero = () => {
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center gap-4">
             <Button 
-               href="/contact" 
-               className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0"
+               className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[var(--color-stone-900)] font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0"
+               href="/contact"
             >
               Demander un accompagnement
             </Button>
             
             <Button 
-               href="/services" 
                className="bg-transparent border border-white text-white hover:bg-white/10 font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base"
+               href="/services"
             >
               Découvrir nos services
             </Button>
