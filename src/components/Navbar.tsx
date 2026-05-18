@@ -4,6 +4,7 @@ import { getPayload } from 'payload'
 import config from '@payload-config'
 import { SLSLogo } from './icons/SLSLogo'
 import { MobileNav } from './MobileNav'
+import { NavbarFrame } from './NavbarFrame'
 import type { Header as HeaderType } from '@/payload-types'
 
 type NavLink = NonNullable<HeaderType['navLinks']>[number]
@@ -50,7 +51,7 @@ export async function Navbar() {
   const { navLinks, cta } = await getHeader()
 
   return (
-    <header className="absolute top-0 left-0 w-full z-50 bg-transparent border-b border-white/10">
+    <NavbarFrame>
       <div className="max-w-[var(--container-max-width)] mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
 
         {/* Logo */}
@@ -108,6 +109,6 @@ export async function Navbar() {
         {/* Mobile Nav (client component — handles hamburger + slide-out) */}
         <MobileNav navLinks={navLinks as Parameters<typeof MobileNav>[0]['navLinks']} cta={cta ?? undefined} />
       </div>
-    </header>
+    </NavbarFrame>
   )
 }
