@@ -1,0 +1,3 @@
+## 2026-05-18 - Payload DB Fetching Bypasses Next.js Memoization
+**Learning:** Direct database interactions in Next.js Server Components via `getPayload` (e.g., in `generateMetadata` combined with the main page component, or global fetches in layout components like Footer/Navbar) bypass native Next.js `fetch` memoization. This causes N+1 redundant database queries during a single Server-Side Rendering (SSR) request cycle.
+**Action:** Always manually wrap data-fetching functions that use `getPayload` with React's `cache()` function (from `react`) when they are called multiple times in a single request cycle or across the React Server Component tree.
