@@ -103,7 +103,7 @@ export async function Navbar() {
         {/* Desktop CTA */}
         <div className="hidden lg:flex items-center">
           <Link
-            className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-white font-bold px-8 py-2.5 rounded-md text-sm transition-all"
+            className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[#1A1A1A] font-bold px-8 py-2.5 rounded-md text-sm transition-all"
             href={cta?.link ?? '/contact'}
           >
             {cta?.label ?? 'Contact'}
