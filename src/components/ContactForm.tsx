@@ -116,7 +116,7 @@ export function ContactForm() {
       {/* Submit */}
       <div className="mt-8 flex justify-center w-full">
         <button type="submit" disabled={isPending}
-          className="bg-[#FFCD0E] hover:bg-[#FFCD0E]/90 disabled:opacity-60 disabled:cursor-not-allowed text-white px-8 py-3 rounded-[4px] font-bold font-[&#39;Rubik&#39;] text-[14px] transition-all flex items-center justify-center gap-2 group shadow-sm active:scale-95">
+          className="bg-[#FFCD0E] hover:bg-[#FFCD0E]/90 disabled:opacity-60 disabled:cursor-not-allowed text-[#1A1A1A] px-8 py-3 rounded-[4px] font-bold font-[&#39;Rubik&#39;] text-[14px] transition-all flex items-center justify-center gap-2 group shadow-sm active:scale-95">
           {isPending ? 'Envoi en cours...' : 'Envoyer ma demande'}
           {!isPending && (
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transform transition-transform group-hover:translate-x-1">

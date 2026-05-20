@@ -26,7 +26,7 @@ export const HeroApropos = () => {
           </p>
           <Link 
             href="/contact"
-            className="inline-block bg-[var(--color-primary)] text-white px-8 py-3.5 rounded-md font-semibold text-[15px] hover:bg-[#FFCD0E]/90 transition-colors shadow-sm"
+            className="inline-block bg-[var(--color-primary)] text-[#1A1A1A] px-8 py-3.5 rounded-md font-semibold text-[15px] hover:bg-[#FFCD0E]/90 transition-colors shadow-sm"
           >
             Contactez-nous
           </Link>

@@ -30,7 +30,7 @@ export const ServicesSection = () => {
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-10 py-3 rounded-lg font-semibold text-sm transition-all duration-300 min-w-[140px] ${
                   activeTab === tab.id
-                    ? 'bg-[var(--color-primary)] text-white shadow-md'
+                    ? 'bg-[var(--color-primary)] text-[#1A1A1A] shadow-md'
                     : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB]'
                 }`}
               >
