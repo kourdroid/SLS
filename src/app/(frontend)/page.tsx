@@ -1,53 +1,54 @@
-import { getPayload } from 'payload'
-import config from '@payload-config'
 import type { Page } from '@/payload-types'
-import { RenderBlocks } from '@/components/blocks/RenderBlocks'
-import { generateSeoMetadata } from '@/lib/seo/metadata'
 
+import { RenderBlocks } from '@/components/blocks/RenderBlocks'
+import { CompanyShowcase } from '@/components/CompanyShowcase';
+import { CtaBanner } from '@/components/CtaBanner';
+import { Ecosystem } from '@/components/Ecosystem';
+import { FAQ } from '@/components/FAQ';
 import { Hero } from '@/components/Hero';
 import { Partners } from '@/components/Partners';
-import { CompanyShowcase } from '@/components/CompanyShowcase';
 import { ServicesSection } from '@/components/ServicesSection';
-import { Ecosystem } from '@/components/Ecosystem';
 import { UseCasesTestimonials } from '@/components/UseCasesTestimonials';
-import { FAQ } from '@/components/FAQ';
-import { CtaBanner } from '@/components/CtaBanner';
+import { generateSeoMetadata } from '@/lib/seo/metadata'
+import config from '@payload-config'
+import { getPayload } from 'payload'
+import { cache } from 'react'
 
-async function getHomePage(): Promise<Page | null> {
+const getHomePage = cache(async (): Promise<null | Page> => {
   try {
     const payload = await getPayload({ config })
     const { docs } = await payload.find({
       collection: 'pages',
+      depth: 2,
+      limit: 1,
       where: {
         slug: { equals: 'home' },
       },
-      depth: 2,
-      limit: 1,
     })
-    return (docs[0] as Page) ?? null
+    return (docs[0]) ?? null
   } catch {
     return null
   }
-}
+})
 
 export async function generateMetadata() {
   const page = await getHomePage()
 
   if (page) {
-    const meta = page.meta as { title?: string; description?: string; noIndex?: boolean; image?: { url: string } } | undefined
+    const meta = page.meta as { description?: string; image?: { url: string }; noIndex?: boolean; title?: string } | undefined
     return generateSeoMetadata({
-      title: meta?.title ?? page.title,
+      canonicalUrl: 'https://slspartner.ma/',
       description: meta?.description ?? undefined,
       image: meta?.image?.url ?? undefined,
       noIndex: meta?.noIndex ?? false,
-      canonicalUrl: 'https://slspartner.ma/',
+      title: meta?.title ?? page.title,
     })
   }
 
   return generateSeoMetadata({
-    title: 'Expert en Optimisation Logistique & Supply Chain',
-    description: 'Cabinet de conseil spécialisé dans l\'optimisation de la supply chain, logistique, solutions 3PL, et digitalisation des processus.',
     canonicalUrl: 'https://slspartner.ma/',
+    description: 'Cabinet de conseil spécialisé dans l\'optimisation de la supply chain, logistique, solutions 3PL, et digitalisation des processus.',
+    title: 'Expert en Optimisation Logistique & Supply Chain',
   })
 }
 

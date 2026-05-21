@@ -1,43 +1,45 @@
-import { getPayload } from 'payload'
+import type { Page } from '@/payload-types'
+import type { Metadata } from 'next'
+
+import { RenderBlocks } from '@/components/blocks/RenderBlocks'
+import { generateSeoMetadata } from '@/lib/seo/metadata'
 import config from '@payload-config'
 import { notFound } from 'next/navigation'
-import type { Metadata } from 'next'
-import { RenderBlocks } from '@/components/blocks/RenderBlocks'
-import type { Page } from '@/payload-types'
-import { generateSeoMetadata } from '@/lib/seo/metadata'
+import { getPayload } from 'payload'
+import { cache } from 'react'
 
 type Props = {
   params: Promise<{ slug: string }>
 }
 
-async function getPage(slug: string): Promise<Page | null> {
+const getPage = cache(async (slug: string): Promise<null | Page> => {
   try {
     const payload = await getPayload({ config })
     const { docs } = await payload.find({
       collection: 'pages',
-      where: { slug: { equals: slug } },
       depth: 2,
       limit: 1,
+      where: { slug: { equals: slug } },
     })
-    return (docs[0] as Page) ?? null
+    return (docs[0]) ?? null
   } catch {
     return null
   }
-}
+})
 
 export async function generateStaticParams() {
   try {
     const payload = await getPayload({ config })
     const { docs } = await payload.find({
       collection: 'pages',
-      where: { _status: { equals: 'published' } },
       depth: 0,
       limit: 200,
       select: { slug: true },
+      where: { _status: { equals: 'published' } },
     })
     return docs
       .filter((doc) => doc.slug && doc.slug !== '/' && doc.slug !== 'home')
-      .map((doc) => ({ slug: doc.slug as string }))
+      .map((doc) => ({ slug: doc.slug }))
   } catch {
     return []
   }
@@ -49,18 +51,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const page = await getPage(slug)
 
-  if (!page) return { title: 'Page introuvable | SLS Partner' }
+  if (!page) {return { title: 'Page introuvable | SLS Partner' }}
 
-  const meta = page.meta as { title?: string; description?: string; noIndex?: boolean; image?: { url: string } } | undefined
+  const meta = page.meta as { description?: string; image?: { url: string }; noIndex?: boolean; title?: string } | undefined
   const baseUrl = process.env.NEXT_PUBLIC_SERVER_URL ?? 'https://slspartner.ma'
   const canonical = `${baseUrl}/${slug}`
 
   return generateSeoMetadata({
-    title: meta?.title ?? page.title,
+    canonicalUrl: canonical,
     description: meta?.description ?? undefined,
     image: meta?.image?.url ?? undefined,
     noIndex: meta?.noIndex ?? false,
-    canonicalUrl: canonical,
+    title: meta?.title ?? page.title,
   })
 }
 
@@ -70,7 +72,7 @@ export default async function DynamicPage({ params }: Props) {
   const { slug } = await params
   const page = await getPage(slug)
 
-  if (!page) notFound()
+  if (!page) {notFound()}
 
   return (
     <main className="flex flex-col min-h-screen">
