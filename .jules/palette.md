@@ -1,0 +1,3 @@
+## 2025-05-24 - [Primary Background Text Contrast]
+**Learning:** The primary brand color (`var(--color-primary)`, #FFCD0E) has a light luminance value, meaning that white text placed directly on it fails accessibility contrast standards and appears "washed out" or hard to read, creating a weak visual hierarchy.
+**Action:** Always use dark text (e.g. `var(--color-stone-900)`) on elements with `var(--color-primary)` backgrounds to ensure clear readability and adherence to the established design system constraint. Replace any `text-white` on `bg-[var(--color-primary)]` with `text-[var(--color-stone-900)]`.
