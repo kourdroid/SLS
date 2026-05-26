@@ -57,7 +57,7 @@ export const OurExpertise = () => {
               <div className="w-16 h-16 bg-neutral-50 rounded-xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300">
                 {item.icon}
               </div>
-              <h3 className="text-2xl font-bold mb-4 text-stone-900 group-hover:text-[var(--color-primary)] transition-colors">
+              <h3 className="text-2xl font-bold mb-4 text-stone-900 group-hover:text-[var(--color-primary)] transition-colors duration-300">
                 {item.title}
               </h3>
               <p className="text-stone-600 mb-8 flex-grow leading-relaxed">

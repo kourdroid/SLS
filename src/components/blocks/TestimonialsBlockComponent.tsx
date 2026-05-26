@@ -44,7 +44,7 @@ export function TestimonialsBlockComponent({ heading, subheading, testimonials }
           <div className="mt-8 text-center md:text-left">
             <Link 
               href="/cas-d-usage" 
-              className="inline-flex items-center text-[#FFCD0E] font-medium hover:text-white transition-colors group"
+              className="inline-flex items-center text-[#FFCD0E] font-medium hover:text-white transition-colors duration-300 group"
             >
               En savoir plus
               <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor">

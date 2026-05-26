@@ -63,7 +63,7 @@ export const Why3PL = () => {
               <div key={index} className="flex flex-col items-center group">
                 {/* Circle Icon */}
                 <div className="w-[120px] h-[120px] rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center mb-6 transition-all duration-300 group-hover:shadow-md group-hover:border-[#FFCD0E]/50 ring-4 ring-white">
-                  <div className="relative text-gray-300 group-hover:text-gray-600 transition-colors">
+                  <div className="relative text-gray-300 group-hover:text-gray-600 transition-colors duration-300">
                     {/* SVG Image Placeholder looking visual in the original image */}
                     <div className="w-12 h-12">
                       <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1} strokeLinecap="round" strokeLinejoin="round">

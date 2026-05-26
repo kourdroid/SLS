@@ -72,7 +72,7 @@ export function MobileNav({ navLinks, cta }: MobileNavProps) {
               link.type === 'dropdown' && link.children ? (
                 <div key={i}>
                   <button
-                    className="w-full text-left py-3 px-2 text-white font-medium text-base flex justify-between items-center hover:text-[var(--color-primary)] transition-colors"
+                    className="w-full text-left py-3 px-2 text-white font-medium text-base flex justify-between items-center hover:text-[var(--color-primary)] transition-colors duration-300"
                     onClick={() => setOpenDropdown(openDropdown === i ? null : i)}
                   >
                     {link.label}
@@ -86,7 +86,7 @@ export function MobileNav({ navLinks, cta }: MobileNavProps) {
                         <Link
                           key={j}
                           href={resolveLink(child)}
-                          className="py-2 px-2 text-sm text-neutral-300 hover:text-[var(--color-primary)] transition-colors"
+                          className="py-2 px-2 text-sm text-neutral-300 hover:text-[var(--color-primary)] transition-colors duration-300"
                           onClick={() => setIsOpen(false)}
                         >
                           {child.label}
@@ -99,7 +99,7 @@ export function MobileNav({ navLinks, cta }: MobileNavProps) {
                 <Link
                   key={i}
                   href={resolveLink(link)}
-                  className="py-3 px-2 text-white font-medium text-base hover:text-[var(--color-primary)] transition-colors"
+                  className="py-3 px-2 text-white font-medium text-base hover:text-[var(--color-primary)] transition-colors duration-300"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
@@ -110,7 +110,7 @@ export function MobileNav({ navLinks, cta }: MobileNavProps) {
           {cta?.label && cta?.link && (
             <Link
               href={cta.link}
-              className="w-full bg-[var(--color-primary)] text-[#1A1A1A] font-bold px-6 py-3 rounded-md text-center text-sm hover:bg-[var(--color-primary)]/90 transition-colors"
+              className="w-full bg-[var(--color-primary)] text-[#1A1A1A] font-bold px-6 py-3 rounded-md text-center text-sm hover:bg-[var(--color-primary)]/90 transition-colors duration-300"
               onClick={() => setIsOpen(false)}
             >
               {cta.label}

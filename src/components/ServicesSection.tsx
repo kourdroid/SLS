@@ -91,7 +91,7 @@ export const ServicesSection = () => {
               <div>
                 <Link 
                   href="/consulting" 
-                  className="inline-flex items-center gap-3 text-[var(--color-primary)] font-medium text-[15px] hover:text-[#FFCD0E]/80 transition-colors group"
+                  className="inline-flex items-center gap-3 text-[var(--color-primary)] font-medium text-[15px] hover:text-[#FFCD0E]/80 transition-colors duration-300 group"
                 >
                   Voir le détails
                   <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">

@@ -39,7 +39,7 @@ export function FAQBlockComponent({ heading, subheading, items }: FAQBlockProps)
             {items.map((item, index) => (
               <div 
                 key={index} 
-                className="border border-neutral-100 rounded-xl overflow-hidden bg-white hover:border-neutral-200 transition-colors"
+                className="border border-neutral-100 rounded-xl overflow-hidden bg-white hover:border-neutral-200 transition-colors duration-300"
               >
                 <button
                   onClick={() => toggleFaq(index)}

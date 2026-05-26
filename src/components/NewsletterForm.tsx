@@ -30,7 +30,7 @@ export function NewsletterForm() {
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Entrez votre email"
           required
-          className="w-full bg-[#1A1A1A] border border-white/10 rounded-md py-3 pl-4 pr-12 text-white text-sm placeholder:text-neutral-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors"
+          className="w-full bg-[#1A1A1A] border border-white/10 rounded-md py-3 pl-4 pr-12 text-white text-sm placeholder:text-neutral-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors duration-300"
         />
         <button
           type="submit"
