@@ -35,14 +35,14 @@ export const Hero = () => {
           <div className="flex flex-wrap items-center gap-4">
             <Button 
                href="/contact" 
-               className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[#1A1A1A] font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0"
+               className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[#1A1A1A] font-bold px-8 py-3.5 rounded-md transition-all duration-300 text-sm md:text-base border-none shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0"
             >
               Demander un accompagnement
             </Button>
             
             <Button 
                href="/services" 
-               className="bg-transparent border border-white text-white hover:bg-white/10 font-bold px-8 py-3.5 rounded-md transition-all text-sm md:text-base"
+               className="bg-transparent border border-white text-white hover:bg-white/10 font-bold px-8 py-3.5 rounded-md transition-all duration-300 text-sm md:text-base"
             >
               Découvrir nos services
             </Button>

@@ -93,10 +93,10 @@ export const UseCaseGrid = () => {
 
         {/* Pagination */}
         <div className="flex justify-center items-center gap-5 mt-16 lg:mt-24">
-          <button className="w-[55px] h-[55px] rounded-full flex items-center justify-center bg-white shadow-[0px_2px_8px_rgba(0,0,0,0.11)] group transition-all">
+          <button className="w-[55px] h-[55px] rounded-full flex items-center justify-center bg-white shadow-[0px_2px_8px_rgba(0,0,0,0.11)] group transition-all duration-300">
             <span className="text-[#1D1D1B] text-[24px] font-['Rubik'] font-normal">1</span>
           </button>
-          <button className="w-[48px] h-[48px] rounded-full flex items-center justify-center bg-[#C8C3C4]/50 shadow-[0px_2px_8px_rgba(0,0,0,0.11)] hover:bg-white hover:w-[55px] hover:h-[55px] transition-all group">
+          <button className="w-[48px] h-[48px] rounded-full flex items-center justify-center bg-[#C8C3C4]/50 shadow-[0px_2px_8px_rgba(0,0,0,0.11)] hover:bg-white hover:w-[55px] hover:h-[55px] transition-all duration-300 group">
             <span className="text-[#1D1D1B] text-[20px] font-['Rubik'] font-normal group-hover:text-[24px]">2</span>
           </button>
         </div>

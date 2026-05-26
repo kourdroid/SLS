@@ -87,7 +87,7 @@ export function UseCaseGridBlockComponent({ heading, useCases }: UseCaseGridBloc
                 <button 
                   key={page}
                   onClick={() => setCurrentPage(page)}
-                  className={`rounded-full flex items-center justify-center shadow-[0px_2px_8px_rgba(0,0,0,0.11)] transition-all group ${
+                  className={`rounded-full flex items-center justify-center shadow-[0px_2px_8px_rgba(0,0,0,0.11)] transition-all duration-300 group ${
                     isActive 
                       ? 'w-[55px] h-[55px] bg-white' 
                       : 'w-[48px] h-[48px] bg-[#C8C3C4]/50 hover:bg-white hover:w-[55px] hover:h-[55px]'

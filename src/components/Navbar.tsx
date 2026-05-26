@@ -78,7 +78,7 @@ export async function Navbar() {
                   <div className="flex flex-col py-2">
                     {link.children.map((subLink, j: number) => (
                       <Link
-                        className="px-5 py-2.5 text-[14px] text-gray-700 hover:bg-[#FFCD0E]/10 hover:text-[#1A1A1A] font-medium transition-colors"
+                        className="px-5 py-2.5 text-[14px] text-gray-700 hover:bg-[#FFCD0E]/10 hover:text-[#1A1A1A] font-medium transition-colors duration-300"
                         href={resolveLink(subLink)}
                         key={j}
                       >
@@ -103,7 +103,7 @@ export async function Navbar() {
         {/* Desktop CTA */}
         <div className="hidden lg:flex items-center">
           <Link
-            className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[#1A1A1A] font-bold px-8 py-2.5 rounded-md text-sm transition-all"
+            className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 text-[#1A1A1A] font-bold px-8 py-2.5 rounded-md text-sm transition-all duration-300"
             href={cta?.link ?? '/contact'}
           >
             {cta?.label ?? 'Contact'}

@@ -93,7 +93,7 @@ export async function Footer() {
             <ul className="flex flex-col gap-4">
               {data.navigationLinks.map((link, i) => (
                 <li key={i}>
-                  <Link className="text-neutral-400 hover:text-[var(--color-primary)] transition-colors text-sm" href={resolveLink(link)}>
+                  <Link className="text-neutral-400 hover:text-[var(--color-primary)] transition-colors duration-300 text-sm" href={resolveLink(link)}>
                     {link.label}
                   </Link>
                 </li>
@@ -138,7 +138,7 @@ export async function Footer() {
           </p>
           <div className="flex items-center gap-6">
             {data.legalLinks.map((link, i) => (
-              <Link className="text-neutral-500 text-xs hover:text-[var(--color-primary)] transition-colors" href={link.url} key={i}>
+              <Link className="text-neutral-500 text-xs hover:text-[var(--color-primary)] transition-colors duration-300" href={link.url} key={i}>
                 {link.label}
               </Link>
             ))}

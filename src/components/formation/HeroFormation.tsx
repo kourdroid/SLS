@@ -26,7 +26,7 @@ export const HeroFormation = () => {
           <div className="flex flex-col sm:flex-row gap-4 mt-4">
             <Link 
               href="/contact?subject=formation" 
-              className="bg-[#FFCD0E] hover:bg-[#e0b50c] text-[#1D1D1B] px-8 py-3.5 rounded-md font-bold font-['Rubik'] text-[15px] transition-colors inline-flex justify-center items-center shadow-md active:scale-95"
+              className="bg-[#FFCD0E] hover:bg-[#e0b50c] text-[#1D1D1B] px-8 py-3.5 rounded-md font-bold font-['Rubik'] text-[15px] transition-colors duration-300 inline-flex justify-center items-center shadow-md active:scale-95"
             >
               Découvrir nos formations
             </Link>
