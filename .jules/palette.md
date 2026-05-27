@@ -1,0 +1,4 @@
+## 2024-05-27 - Tactile Feedback and Dynamic Hover States
+
+**Learning:** The application's core `Button` and interaction components lacked uniform active states and relied on specific background color classes for hover effects. Because the project leans heavily on CSS variables for its primary palette (e.g., `var(--color-primary)`), using utility classes like `hover:brightness-95` provides a much safer, automatically-scaling hover visual without needing to hardcode separate "hover variants" of theme colors. Additionally, core primitives lacked tactile feedback.
+**Action:** When refining interactive components across the app, implement `active:scale-[0.98]` for a universally consistent tactile response. Utilize generic brightness/opacity adjustments (like `hover:brightness-95`) rather than explicitly swapping background colors for hover states, ensuring complete compatibility with the app's existing CSS variable design system.
