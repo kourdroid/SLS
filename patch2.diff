@@ -1,0 +1,24 @@
+--- src/components/ServicesSection.tsx
++++ src/components/ServicesSection.tsx
+@@ -75,12 +75,17 @@
+               <div>
+                 <Link
+                   href="/consulting"
+-                  className="inline-flex items-center gap-3 text-[var(--color-primary)] font-medium text-[15px] hover:text-[#FFCD0E]/80 transition-colors group"
++                  className="inline-flex items-center gap-3 text-[var(--color-primary)] font-bold uppercase tracking-wide text-sm group/link mt-auto"
+                 >
+-                  Voir le détails
+-                  <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+-                  </svg>
++                  <span className="relative">
++                    Voir le détails
++                    <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--color-primary)] transition-all duration-300 group-hover/link:w-full" />
++                  </span>
++                  <span className="flex items-center justify-center w-8 h-8 rounded-full bg-white/10 text-[var(--color-primary)] group-hover/link:bg-[var(--color-primary)] group-hover/link:text-[var(--color-stone-900)] transition-all duration-300 group-hover/link:translate-x-1">
++                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
++                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
++                    </svg>
++                  </span>
+                 </Link>
+               </div>

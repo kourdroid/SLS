@@ -1,0 +1,121 @@
+
+> sls@1.0.0 start /app
+> cross-env NODE_OPTIONS=--no-deprecation next start
+
+▲ Next.js 16.2.1
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 207ms
+{
+  err: Error: getaddrinfo ENOTFOUND smtp.example.com
+      at ignore-listed frames {
+    errno: -3007,
+    code: 'EDNS',
+    syscall: 'getaddrinfo',
+    hostname: 'smtp.example.com',
+    command: 'CONN'
+  },
+  msg: 'Error verifying Nodemailer transport.'
+}
+⨯ The requested resource isn't a valid image for /ecosystem/partenaires.png received null
+[22:43:56] [31mERROR[39m: [36mError: cannot connect to Postgres. Details: [39m
+    err: {
+      "type": "AggregateError",
+      "message": "",
+      "stack":
+          AggregateError:
+              at /app/node_modules/.pnpm/pg-pool@3.13.0_pg@8.16.3/node_modules/pg-pool/index.js:45:11
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async g (/app/.next/server/chunks/ssr/_0u-e5z~._.js:157:30232)
+              at async Object.h [as connect] (/app/.next/server/chunks/ssr/_0u-e5z~._.js:157:30474)
+              at async bt.init (/app/.next/server/chunks/ssr/_0u-e5z~._.js:2544:9952)
+      "aggregateErrors": [
+        {
+          "type": "Error",
+          "message": "connect ECONNREFUSED ::1:5432",
+          "stack":
+              Error: connect ECONNREFUSED ::1:5432
+                  at createConnectionError (node:net:1678:14)
+                  at afterConnectMultiple (node:net:1708:16)
+                  at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+          "errno": -111,
+          "code": "ECONNREFUSED",
+          "syscall": "connect",
+          "address": "::1",
+          "port": 5432
+        },
+        {
+          "type": "Error",
+          "message": "connect ECONNREFUSED 127.0.0.1:5432",
+          "stack":
+              Error: connect ECONNREFUSED 127.0.0.1:5432
+                  at createConnectionError (node:net:1678:14)
+                  at afterConnectMultiple (node:net:1708:16)
+                  at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+          "errno": -111,
+          "code": "ECONNREFUSED",
+          "syscall": "connect",
+          "address": "127.0.0.1",
+          "port": 5432
+        }
+      ],
+      "code": "ECONNREFUSED"
+    }
+undefined
+⨯ unhandledRejection:  undefined
+{
+  err: Error: getaddrinfo ENOTFOUND smtp.example.com
+      at ignore-listed frames {
+    errno: -3007,
+    code: 'EDNS',
+    syscall: 'getaddrinfo',
+    hostname: 'smtp.example.com',
+    command: 'CONN'
+  },
+  msg: 'Error verifying Nodemailer transport.'
+}
+[22:43:56] [31mERROR[39m: [36mError: cannot connect to Postgres. Details: [39m
+    err: {
+      "type": "AggregateError",
+      "message": "",
+      "stack":
+          AggregateError:
+              at /app/node_modules/.pnpm/pg-pool@3.13.0_pg@8.16.3/node_modules/pg-pool/index.js:45:11
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async g (/app/.next/server/chunks/ssr/_0u-e5z~._.js:157:30232)
+              at async Object.h [as connect] (/app/.next/server/chunks/ssr/_0u-e5z~._.js:157:30474)
+              at async bt.init (/app/.next/server/chunks/ssr/_0u-e5z~._.js:2544:9952)
+      "aggregateErrors": [
+        {
+          "type": "Error",
+          "message": "connect ECONNREFUSED ::1:5432",
+          "stack":
+              Error: connect ECONNREFUSED ::1:5432
+                  at createConnectionError (node:net:1678:14)
+                  at afterConnectMultiple (node:net:1708:16)
+                  at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+          "errno": -111,
+          "code": "ECONNREFUSED",
+          "syscall": "connect",
+          "address": "::1",
+          "port": 5432
+        },
+        {
+          "type": "Error",
+          "message": "connect ECONNREFUSED 127.0.0.1:5432",
+          "stack":
+              Error: connect ECONNREFUSED 127.0.0.1:5432
+                  at createConnectionError (node:net:1678:14)
+                  at afterConnectMultiple (node:net:1708:16)
+                  at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+          "errno": -111,
+          "code": "ECONNREFUSED",
+          "syscall": "connect",
+          "address": "127.0.0.1",
+          "port": 5432
+        }
+      ],
+      "code": "ECONNREFUSED"
+    }
+undefined
+⨯ unhandledRejection:  undefined
