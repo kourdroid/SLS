@@ -1,3 +1,7 @@
 ## 2024-05-19 - [Cache Payload Database Queries in Next.js Server Components]
 **Learning:** Next.js Server Components using `getPayload` for direct database interactions bypass native `fetch` memoization. This causes redundant database queries when global components (like Navbars and Footers) request the same data during a single server-side rendering cycle.
 **Action:** Always wrap data fetching functions that use `getPayload` in Next.js Server Components with React's `cache()` function (e.g., `const getData = cache(async () => { ... })`) to deduplicate database queries during a single SSR pass.
+
+## 2025-02-27 - Frontend Bundle Size & Client-side Component Registries
+**Learning:** In a Payload CMS + Next.js App Router architecture, a `'use client'` component acting as a generic block renderer (e.g., `RenderBlocks.tsx`) that statically imports all block components will force Next.js to bundle and ship the ENTIRE block component library to the client on ANY page that renders even a single block. This creates a massive, easily avoidable initial bundle size penalty.
+**Action:** When creating client-side component registries or block renderers, ALWAYS use `next/dynamic` (e.g., `dynamic(() => import('./BlockComponent').then(m => m.BlockComponent))`) to code-split individual components. This ensures only the components actually present in the page's CMS data are downloaded by the user's browser.
