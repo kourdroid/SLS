@@ -1,18 +1,18 @@
-import React from 'react'
 import Link from 'next/link'
+import React from 'react'
 
 interface CtaBannerBlockProps {
+  description?: null | string
   heading: string
-  description?: string | null
-  primaryButtonLabel?: string | null
-  primaryButtonLink?: string | null
-  secondaryButtonLabel?: string | null
-  secondaryButtonLink?: string | null
+  primaryButtonLabel?: null | string
+  primaryButtonLink?: null | string
+  secondaryButtonLabel?: null | string
+  secondaryButtonLink?: null | string
 }
 
 export function CtaBannerBlockComponent({
-  heading,
   description,
+  heading,
   primaryButtonLabel,
   primaryButtonLink,
   secondaryButtonLabel, // keeping secondary button just in case though static only has one
@@ -21,12 +21,12 @@ export function CtaBannerBlockComponent({
   return (
     <section className="bg-[var(--color-primary)] py-20 lg:py-24" id="cta">
       <div className="container max-w-4xl mx-auto px-6 text-center">
-        <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-white mb-6">
+        <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-[var(--color-stone-900)] mb-6">
           {heading}
         </h2>
         
         {description && (
-          <p className="text-white/90 text-[15px] md:text-base mb-10 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-[var(--color-stone-900)]/90 text-[15px] md:text-base mb-10 max-w-2xl mx-auto leading-relaxed">
             {description}
           </p>
         )}
@@ -34,16 +34,16 @@ export function CtaBannerBlockComponent({
         <div className="flex flex-wrap items-center justify-center gap-4">
           {primaryButtonLabel && primaryButtonLink && (
             <Link 
-              href={primaryButtonLink} 
-              className="inline-block px-10 py-3.5 border-2 border-white text-white font-medium text-base rounded-md hover:bg-white hover:text-[var(--color-primary)] transition-colors duration-300"
+              className="inline-block px-10 py-3.5 border-2 border-[var(--color-stone-900)] text-[var(--color-stone-900)] font-medium text-base rounded-md hover:bg-[var(--color-stone-900)] hover:text-white transition-colors duration-300"
+              href={primaryButtonLink}
             >
               {primaryButtonLabel}
             </Link>
           )}
           {secondaryButtonLabel && secondaryButtonLink && (
             <Link
+              className="inline-block px-10 py-3.5 border-2 border-transparent bg-[var(--color-stone-900)] text-white font-medium text-base rounded-md hover:bg-[var(--color-stone-900)]/90 transition-colors duration-300"
               href={secondaryButtonLink}
-              className="inline-block px-10 py-3.5 border-2 border-transparent bg-white text-[var(--color-primary)] font-medium text-base rounded-md hover:bg-neutral-100 transition-colors duration-300"
             >
               {secondaryButtonLabel}
             </Link>
