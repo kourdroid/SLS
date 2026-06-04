@@ -1,33 +1,33 @@
-import React from 'react';
 import Link from 'next/link';
+import React from 'react';
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: 'primary' | 'outline' | 'ghost';
-  href?: string;
-  className?: string;
   children: React.ReactNode;
+  className?: string;
+  href?: string;
+  variant?: 'ghost' | 'outline' | 'primary';
 }
 
 export const Button: React.FC<ButtonProps> = ({
-  variant = 'primary',
-  href,
-  className = '',
   children,
+  className = '',
+  href,
+  variant = 'primary',
   ...props
 }) => {
-  const baseStyles = 'inline-flex items-center justify-center font-bold px-6 py-3 rounded-full transition-all duration-300';
+  const baseStyles = 'inline-flex items-center justify-center font-bold px-6 py-3 rounded-full transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0';
   
   const variants = {
-    primary: 'bg-[var(--color-primary)] text-[var(--color-stone-900)] hover:bg-[#e5b80c]',
-    outline: 'border-2 border-[var(--color-stone-900)] text-[var(--color-stone-900)] hover:bg-[var(--color-stone-900)] hover:text-white',
     ghost: 'text-[var(--color-stone-900)] hover:bg-black/5',
+    outline: 'border-2 border-[var(--color-stone-900)] text-[var(--color-stone-900)] hover:bg-[var(--color-stone-900)] hover:text-white',
+    primary: 'bg-[var(--color-primary)] text-[var(--color-stone-900)] hover:bg-[#e5b80c]',
   };
 
   const classes = `${baseStyles} ${variants[variant]} ${className}`;
 
   if (href) {
     return (
-      <Link href={href} className={classes}>
+      <Link className={classes} href={href}>
         {children}
       </Link>
     );
