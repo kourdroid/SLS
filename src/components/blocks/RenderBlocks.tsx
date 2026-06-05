@@ -1,53 +1,58 @@
 'use client'
 
+import dynamic from 'next/dynamic'
+
+// ⚡ Bolt: Use next/dynamic to code-split CMS blocks.
+// This prevents sending the entire block library to the client on every page load,
+// reducing initial JavaScript bundle size and improving page load performance.
 import React from 'react'
 
 // Block components
-import { HeroBlockComponent } from './HeroBlockComponent'
-import { PartnersBlockComponent } from './PartnersBlockComponent'
-import { CompanyShowcaseBlockComponent } from './CompanyShowcaseBlockComponent'
-import { ServicesGridBlockComponent } from './ServicesGridBlockComponent'
-import { EcosystemBlockComponent } from './EcosystemBlockComponent'
-import { TestimonialsBlockComponent } from './TestimonialsBlockComponent'
-import { FAQBlockComponent } from './FAQBlockComponent'
-import { CtaBannerBlockComponent } from './CtaBannerBlockComponent'
-import { ContentBlockComponent } from './ContentBlockComponent'
-import { WhySectionBlockComponent } from './WhySectionBlockComponent'
-import { DomainsBlockComponent } from './DomainsBlockComponent'
-import { MethodologyBlockComponent } from './MethodologyBlockComponent'
-import { TimelineBlockComponent } from './TimelineBlockComponent'
-import { StatsBlockComponent } from './StatsBlockComponent'
-import { ContactBlockComponent } from './ContactBlockComponent'
-import { AboutDetailsBlockComponent } from './AboutDetailsBlockComponent'
-import { OurAdnBlockComponent } from './OurAdnBlockComponent'
-import { UseCaseGridBlockComponent } from './UseCaseGridBlockComponent'
+const HeroBlockComponent = dynamic(() => import('./HeroBlockComponent').then(m => m.HeroBlockComponent))
+const PartnersBlockComponent = dynamic(() => import('./PartnersBlockComponent').then(m => m.PartnersBlockComponent))
+const CompanyShowcaseBlockComponent = dynamic(() => import('./CompanyShowcaseBlockComponent').then(m => m.CompanyShowcaseBlockComponent))
+const ServicesGridBlockComponent = dynamic(() => import('./ServicesGridBlockComponent').then(m => m.ServicesGridBlockComponent))
+const EcosystemBlockComponent = dynamic(() => import('./EcosystemBlockComponent').then(m => m.EcosystemBlockComponent))
+const TestimonialsBlockComponent = dynamic(() => import('./TestimonialsBlockComponent').then(m => m.TestimonialsBlockComponent))
+const FAQBlockComponent = dynamic(() => import('./FAQBlockComponent').then(m => m.FAQBlockComponent))
+const CtaBannerBlockComponent = dynamic(() => import('./CtaBannerBlockComponent').then(m => m.CtaBannerBlockComponent))
+const ContentBlockComponent = dynamic(() => import('./ContentBlockComponent').then(m => m.ContentBlockComponent))
+const WhySectionBlockComponent = dynamic(() => import('./WhySectionBlockComponent').then(m => m.WhySectionBlockComponent))
+const DomainsBlockComponent = dynamic(() => import('./DomainsBlockComponent').then(m => m.DomainsBlockComponent))
+const MethodologyBlockComponent = dynamic(() => import('./MethodologyBlockComponent').then(m => m.MethodologyBlockComponent))
+const TimelineBlockComponent = dynamic(() => import('./TimelineBlockComponent').then(m => m.TimelineBlockComponent))
+const StatsBlockComponent = dynamic(() => import('./StatsBlockComponent').then(m => m.StatsBlockComponent))
+const ContactBlockComponent = dynamic(() => import('./ContactBlockComponent').then(m => m.ContactBlockComponent))
+const AboutDetailsBlockComponent = dynamic(() => import('./AboutDetailsBlockComponent').then(m => m.AboutDetailsBlockComponent))
+const OurAdnBlockComponent = dynamic(() => import('./OurAdnBlockComponent').then(m => m.OurAdnBlockComponent))
+const UseCaseGridBlockComponent = dynamic(() => import('./UseCaseGridBlockComponent').then(m => m.UseCaseGridBlockComponent))
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const blockComponents: Record<string, React.ComponentType<any>> = {
-  heroBlock: HeroBlockComponent,
-  partnersBlock: PartnersBlockComponent,
-  companyShowcaseBlock: CompanyShowcaseBlockComponent,
-  servicesGridBlock: ServicesGridBlockComponent,
-  ecosystemBlock: EcosystemBlockComponent,
-  testimonialsBlock: TestimonialsBlockComponent,
-  faqBlock: FAQBlockComponent,
-  ctaBannerBlock: CtaBannerBlockComponent,
-  contentBlock: ContentBlockComponent,
-  whySectionBlock: WhySectionBlockComponent,
-  domainsBlock: DomainsBlockComponent,
-  methodologyBlock: MethodologyBlockComponent,
-  timelineBlock: TimelineBlockComponent,
-  statsBlock: StatsBlockComponent,
-  contactBlock: ContactBlockComponent,
   aboutDetailsBlock: AboutDetailsBlockComponent,
+  companyShowcaseBlock: CompanyShowcaseBlockComponent,
+  contactBlock: ContactBlockComponent,
+  contentBlock: ContentBlockComponent,
+  ctaBannerBlock: CtaBannerBlockComponent,
+  domainsBlock: DomainsBlockComponent,
+  ecosystemBlock: EcosystemBlockComponent,
+  faqBlock: FAQBlockComponent,
+  heroBlock: HeroBlockComponent,
+  methodologyBlock: MethodologyBlockComponent,
   ourAdnBlock: OurAdnBlockComponent,
+  partnersBlock: PartnersBlockComponent,
+  servicesGridBlock: ServicesGridBlockComponent,
+  statsBlock: StatsBlockComponent,
+  testimonialsBlock: TestimonialsBlockComponent,
+  timelineBlock: TimelineBlockComponent,
   useCaseGridBlock: UseCaseGridBlockComponent,
+  whySectionBlock: WhySectionBlockComponent,
 }
 
 type Block = {
-  blockType: string
-  id?: string | null
   [key: string]: unknown
+  blockType: string
+  id?: null | string
 }
 
 interface RenderBlocksProps {
@@ -55,7 +60,7 @@ interface RenderBlocksProps {
 }
 
 export function RenderBlocks({ blocks }: RenderBlocksProps) {
-  if (!blocks || blocks.length === 0) return null
+  if (!blocks || blocks.length === 0) {return null}
 
   return (
     <>
