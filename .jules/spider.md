@@ -1,2 +1,6 @@
 ## 2024-05-13 - [Image Alt Text] Learning: Many legacy placeholder images in blocks (e.g. ServicesGridBlockComponent, HeroBlockComponent) use generic alt text or fallback to URL/title, which is sub-optimal for SEO. Action: Review placeholder/fallback alt texts and provide meaningful descriptions or empty string '' for decorative images.
 ## 2024-05-13 - [Missing generateSeoMetadata in hardcoded routes] Learning: The dynamic route [slug]/page.tsx constructs Metadata manually and ignores generateSeoMetadata helper, which means canonicals might be correctly formed but there's no consistency. Meanwhile, static routes like services/consulting/page.tsx, services/3pl/page.tsx, and services/formation/page.tsx are entirely missing metadata, meaning they will only inherit layout metadata and lack specific canonicals/descriptions. Action: Replace hardcoded metadata objects in these page.tsx files with generateSeoMetadata() and proper canonical URLs.
+
+## 2026-06-10 - Ignore Nodemailer Warnings in Build
+**Learning:** During local Next.js production builds (`pnpm build`), Nodemailer transport verification errors (e.g., `Error: getaddrinfo ENOTFOUND smtp.example.com`) are expected due to the isolated testing environment.
+**Action:** Ignore these specific Nodemailer warnings as long as the build exits with `✓ Compiled successfully` and does not throw a fatal error.
