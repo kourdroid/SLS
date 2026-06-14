@@ -70,18 +70,24 @@ export function ServicesGridBlockComponent({ heading, subheading, services }: Se
             {/* Left Image (No padding, touches the edges of its grid cell) */}
             <div className="relative w-full h-full min-h-[400px] lg:min-h-[500px]">
               {activeService.image?.url ? (
-                <Image 
-                  src={activeService.image.url} 
-                  alt={activeService.image.alt || activeService.title}
-                  fill
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
+                <>
+                  {/* SEO optimization: Fallback to an empty string for decorative/placeholder images to prevent screen reader noise and avoid indexing irrelevant images. */}
+                  <Image
+                    src={activeService.image.url}
+                    alt={activeService.image.alt || ""}
+                    fill
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
+                </>
               ) : (
-                <img 
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" 
-                  alt={activeService.title}
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
+                <>
+                  {/* SEO optimization: Empty string alt for generic fallback image. */}
+                  <img
+                    src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
+                    alt=""
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
+                </>
               )}
             </div>
 
