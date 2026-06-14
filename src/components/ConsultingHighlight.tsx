@@ -9,9 +9,10 @@ export const ConsultingHighlight = () => {
           
           {/* Left Block: Image with Overlay Tag */}
           <div className="relative rounded-2xl overflow-hidden shadow-xl aspect-square md:aspect-[4/3] lg:aspect-square">
+            {/* SEO optimization: Empty string alt for decorative/placeholder image to prevent screen reader noise and avoid indexing irrelevant images. */}
             <img 
               src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop" 
-              alt="Consulting Meeting"
+              alt=""
               className="w-full h-full object-cover"
             />
             {/* Yellow Tag Overlay */}
