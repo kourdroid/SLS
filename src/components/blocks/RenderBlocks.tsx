@@ -1,53 +1,34 @@
 'use client'
 
+import dynamic from 'next/dynamic'
 import React from 'react'
-
-// Block components
-import { HeroBlockComponent } from './HeroBlockComponent'
-import { PartnersBlockComponent } from './PartnersBlockComponent'
-import { CompanyShowcaseBlockComponent } from './CompanyShowcaseBlockComponent'
-import { ServicesGridBlockComponent } from './ServicesGridBlockComponent'
-import { EcosystemBlockComponent } from './EcosystemBlockComponent'
-import { TestimonialsBlockComponent } from './TestimonialsBlockComponent'
-import { FAQBlockComponent } from './FAQBlockComponent'
-import { CtaBannerBlockComponent } from './CtaBannerBlockComponent'
-import { ContentBlockComponent } from './ContentBlockComponent'
-import { WhySectionBlockComponent } from './WhySectionBlockComponent'
-import { DomainsBlockComponent } from './DomainsBlockComponent'
-import { MethodologyBlockComponent } from './MethodologyBlockComponent'
-import { TimelineBlockComponent } from './TimelineBlockComponent'
-import { StatsBlockComponent } from './StatsBlockComponent'
-import { ContactBlockComponent } from './ContactBlockComponent'
-import { AboutDetailsBlockComponent } from './AboutDetailsBlockComponent'
-import { OurAdnBlockComponent } from './OurAdnBlockComponent'
-import { UseCaseGridBlockComponent } from './UseCaseGridBlockComponent'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const blockComponents: Record<string, React.ComponentType<any>> = {
-  heroBlock: HeroBlockComponent,
-  partnersBlock: PartnersBlockComponent,
-  companyShowcaseBlock: CompanyShowcaseBlockComponent,
-  servicesGridBlock: ServicesGridBlockComponent,
-  ecosystemBlock: EcosystemBlockComponent,
-  testimonialsBlock: TestimonialsBlockComponent,
-  faqBlock: FAQBlockComponent,
-  ctaBannerBlock: CtaBannerBlockComponent,
-  contentBlock: ContentBlockComponent,
-  whySectionBlock: WhySectionBlockComponent,
-  domainsBlock: DomainsBlockComponent,
-  methodologyBlock: MethodologyBlockComponent,
-  timelineBlock: TimelineBlockComponent,
-  statsBlock: StatsBlockComponent,
-  contactBlock: ContactBlockComponent,
-  aboutDetailsBlock: AboutDetailsBlockComponent,
-  ourAdnBlock: OurAdnBlockComponent,
-  useCaseGridBlock: UseCaseGridBlockComponent,
+  aboutDetailsBlock: dynamic(() => import('./AboutDetailsBlockComponent').then((mod) => mod.AboutDetailsBlockComponent)),
+  companyShowcaseBlock: dynamic(() => import('./CompanyShowcaseBlockComponent').then((mod) => mod.CompanyShowcaseBlockComponent)),
+  contactBlock: dynamic(() => import('./ContactBlockComponent').then((mod) => mod.ContactBlockComponent)),
+  contentBlock: dynamic(() => import('./ContentBlockComponent').then((mod) => mod.ContentBlockComponent)),
+  ctaBannerBlock: dynamic(() => import('./CtaBannerBlockComponent').then((mod) => mod.CtaBannerBlockComponent)),
+  domainsBlock: dynamic(() => import('./DomainsBlockComponent').then((mod) => mod.DomainsBlockComponent)),
+  ecosystemBlock: dynamic(() => import('./EcosystemBlockComponent').then((mod) => mod.EcosystemBlockComponent)),
+  faqBlock: dynamic(() => import('./FAQBlockComponent').then((mod) => mod.FAQBlockComponent)),
+  heroBlock: dynamic(() => import('./HeroBlockComponent').then((mod) => mod.HeroBlockComponent)),
+  methodologyBlock: dynamic(() => import('./MethodologyBlockComponent').then((mod) => mod.MethodologyBlockComponent)),
+  ourAdnBlock: dynamic(() => import('./OurAdnBlockComponent').then((mod) => mod.OurAdnBlockComponent)),
+  partnersBlock: dynamic(() => import('./PartnersBlockComponent').then((mod) => mod.PartnersBlockComponent)),
+  servicesGridBlock: dynamic(() => import('./ServicesGridBlockComponent').then((mod) => mod.ServicesGridBlockComponent)),
+  statsBlock: dynamic(() => import('./StatsBlockComponent').then((mod) => mod.StatsBlockComponent)),
+  testimonialsBlock: dynamic(() => import('./TestimonialsBlockComponent').then((mod) => mod.TestimonialsBlockComponent)),
+  timelineBlock: dynamic(() => import('./TimelineBlockComponent').then((mod) => mod.TimelineBlockComponent)),
+  useCaseGridBlock: dynamic(() => import('./UseCaseGridBlockComponent').then((mod) => mod.UseCaseGridBlockComponent)),
+  whySectionBlock: dynamic(() => import('./WhySectionBlockComponent').then((mod) => mod.WhySectionBlockComponent)),
 }
 
 type Block = {
-  blockType: string
-  id?: string | null
   [key: string]: unknown
+  blockType: string
+  id?: null | string
 }
 
 interface RenderBlocksProps {
@@ -55,7 +36,7 @@ interface RenderBlocksProps {
 }
 
 export function RenderBlocks({ blocks }: RenderBlocksProps) {
-  if (!blocks || blocks.length === 0) return null
+  if (!blocks || blocks.length === 0) {return null}
 
   return (
     <>
