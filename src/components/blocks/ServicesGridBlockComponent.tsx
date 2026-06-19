@@ -79,7 +79,9 @@ export function ServicesGridBlockComponent({ heading, subheading, services }: Se
               ) : (
                 <img 
                   src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" 
-                  alt={activeService.title}
+                  // SEO optimization: Decorative/fallback images use empty alt="" to prevent screen reader noise
+                  // and avoid diluting keyword relevance for search engine crawlers.
+                  alt=""
                   className="absolute inset-0 w-full h-full object-cover"
                 />
               )}
