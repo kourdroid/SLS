@@ -1,3 +1,3 @@
-## 2024-05-20 - Primary Button Contrast
-Learning: The primary design system color (#FFCD0E) has insufficient visual contrast with white text, causing accessibility and legibility issues.
-Action: Updated buttons and active states using the primary background color to use dark text (#1A1A1A) instead of white text.
+YYYY-MM-DD - Connected Form Interactive States
+Learning: Using Tailwind's group-focus-within on field wrappers allows for highlighting labels when the corresponding input is focused, reducing React state management complexity for forms.
+Action: Always prefer group-focus-within for connected interactive states in forms over individual React state.
