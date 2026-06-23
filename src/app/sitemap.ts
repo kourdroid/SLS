@@ -27,8 +27,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       select: { slug: true, updatedAt: true },
     })
 
+    const staticUrls = staticRoutes.map(route => String(route.url));
+
+    // SEO optimization: Filter out CMS pages that are already defined in staticRoutes
+    // or match the 'home' slug to prevent duplicate sitemap entries.
+    // This avoids confusing search engine crawlers with multiple identical URLs.
     cmsRoutes = docs
-      .filter((doc) => doc.slug && doc.slug !== '/')
+      .filter((doc) => {
+        if (!doc.slug || doc.slug === '/' || doc.slug === 'home') return false;
+        const docUrl = `${baseUrl}/${doc.slug}`;
+        if (staticUrls.includes(docUrl)) return false;
+        return true;
+      })
       .map((doc) => ({
         url: `${baseUrl}/${doc.slug}`,
         lastModified: doc.updatedAt ? new Date(doc.updatedAt as string) : new Date(),
