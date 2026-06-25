@@ -17,6 +17,10 @@ const staticRoutes: MetadataRoute.Sitemap = [
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let cmsRoutes: MetadataRoute.Sitemap = []
 
+  // SEO optimization: Filter out CMS slugs that match already statically defined routes
+  // (e.g. 'home', 'a-propos') to prevent duplicate sitemap entries, which can confuse crawlers
+  const staticUrls = new Set(staticRoutes.map((route) => String(route.url)))
+
   try {
     const payload = await getPayload({ config })
     const { docs } = await payload.find({
@@ -28,13 +32,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
 
     cmsRoutes = docs
-      .filter((doc) => doc.slug && doc.slug !== '/')
+      .filter((doc) => doc.slug && doc.slug !== '/' && doc.slug !== 'home')
       .map((doc) => ({
         url: `${baseUrl}/${doc.slug}`,
         lastModified: doc.updatedAt ? new Date(doc.updatedAt as string) : new Date(),
         changeFrequency: 'weekly' as const,
         priority: 0.7,
       }))
+      .filter((route) => !staticUrls.has(String(route.url)))
   } catch {
     // CMS not ready — only static routes
   }
