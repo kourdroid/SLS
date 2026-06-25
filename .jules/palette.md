@@ -1,0 +1,3 @@
+2024-05-24 - [Unified Button Interaction Polish]
+ Learning: Buttons across the site had inconsistent hover states (some scaling, some translating, some just color changes with hardcoded hexes). Standardizing on a subtle lift (translate-y) with shadow enhancement provides a more premium and cohesive tactile feel.
+ Action: Use translate-y-0.5 with shadow-md for primary actions instead of scale or mismatched color darkening.
