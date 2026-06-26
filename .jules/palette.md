@@ -1,0 +1,3 @@
+2024-06-26 - [Better Link Hover States]
+Learning: Using `hover:gap` to animate link icons creates undesirable layout shifts. It's better to use CSS transforms on the icon itself while keeping the container stable. In Next.js with Tailwind, this is achieved cleanly using arbitrary groups like `group/link` and `group-hover/link:translate-x-1`.
+Action: Avoid `hover:gap` for interactive elements and prefer nested CSS transforms on icons for stable motion.
