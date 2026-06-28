@@ -1,5 +1,5 @@
-import React from 'react';
 import Link from 'next/link';
+import React from 'react';
 
 export const CompanyShowcase = () => {
   return (
@@ -10,9 +10,9 @@ export const CompanyShowcase = () => {
           {/* Left: Video Thumbnail */}
           <div className="relative w-full rounded-2xl overflow-hidden shadow-lg aspect-video group cursor-pointer">
             <img 
-              src="https://images.unsplash.com/photo-1587293852726-0e1d163351ec?q=80&w=2070&auto=format&fit=crop" 
-              alt="SLS Partner Plaque Video"
+              alt=""
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="https://images.unsplash.com/photo-1587293852726-0e1d163351ec?q=80&w=2070&auto=format&fit=crop"
             />
             {/* Play Button Overlay */}
             <div className="absolute inset-0 flex items-center justify-center bg-black/10 group-hover:bg-black/20 transition-colors duration-300">
@@ -44,13 +44,13 @@ export const CompanyShowcase = () => {
 
             <div className="pt-2">
               <Link 
-                href="/a-propos" 
                 className="inline-flex items-center gap-2 text-[var(--color-primary)] font-semibold text-lg group"
+                href="/a-propos"
               >
                 En savoir plus
-                <svg className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   {/* Arrow diagonally up-right inside a circle */}
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                  <path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
                 </svg>
                 {/* Wait, the icon is an arrow inside a circle. Let's use an exact SVG for standard arrow up right */}
               </Link>

@@ -1,34 +1,34 @@
-import React from 'react';
 import Link from 'next/link';
+import React from 'react';
 
 const useCases = [
   {
     id: 1,
-    title: 'Use case 1',
+    image: 'https://images.unsplash.com/photo-1586528116311-ad8ed7c80a30?q=80&w=2070&auto=format&fit=crop',
     sub: 'Stratégie et optimisation business',
     text: '"Grâce à leur expertise, nous avons réduit nos coûts logistiques de 25% tout en améliorant nos délais de livraison. Un partenaire de confiance."',
-    image: 'https://images.unsplash.com/photo-1586528116311-ad8ed7c80a30?q=80&w=2070&auto=format&fit=crop'
+    title: 'Use case 1'
   },
   {
     id: 2,
-    title: 'Use case 2',
+    image: 'https://images.unsplash.com/photo-1565011500244-11a51139edbc?q=80&w=2080&auto=format&fit=crop',
     sub: 'Stockage, transport et supply chain',
     text: '"La visibilité en temps réel sur nos flux nous a permis de gagner en réactivité et de mieux servir nos clients. Une solution vraiment performante."',
-    image: 'https://images.unsplash.com/photo-1565011500244-11a51139edbc?q=80&w=2080&auto=format&fit=crop'
+    title: 'Use case 2'
   },
   {
     id: 4, // Intentionally mapped as in the screenshot example
-    title: 'Use case 4',
+    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop',
     sub: 'Programmes adaptés pour les équipes',
     text: '"L\'accompagnement personnalisé et l\'expertise des équipes ont été déterminants dans la transformation de notre supply chain."',
-    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop'
+    title: 'Use case 4'
   },
   {
     id: 5,
-    title: 'Use case 5',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop',
     sub: 'Digitalisation des process logistiques',
     text: '"Une intégration parfaite avec nos outils existants. Les gains de productivité ont dépassé toutes nos attentes."',
-    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop'
+    title: 'Use case 5'
   }
 ];
 
@@ -54,13 +54,13 @@ export const UseCasesTestimonials = () => {
           {/* Link Container */}
           <div className="mt-8 text-center md:text-left">
             <Link 
-              href="/cas-d-usage" 
               className="inline-flex items-center text-[#FFCD0E] font-medium hover:text-white transition-colors"
+              href="/cas-d-usage"
             >
               En savoir plus
-              <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="10" strokeWidth="1.5"/>
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M11 8l4 4-4 4" />
+                <path d="M11 8l4 4-4 4" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" />
               </svg>
             </Link>
           </div>
@@ -72,14 +72,14 @@ export const UseCasesTestimonials = () => {
              <div className="flex overflow-x-auto gap-6 sm:gap-8 snap-x snap-mandatory pb-8 pt-4 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
                {useCases.map((uc) => (
                  <div 
-                   key={uc.id}
                    className="shrink-0 w-[300px] md:w-[340px] xl:w-[360px] h-[480px] relative rounded-2xl overflow-hidden shadow-[0_10px_40px_rgba(0,0,0,0.15)] snap-start group border border-white/5 cursor-pointer isolate"
+                   key={uc.id}
                  >
                    {/* Background Image Cover */}
                    <img 
-                     src={uc.image}
-                     alt={uc.title}
+                     alt=""
                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 z-0"
+                     src={uc.image}
                    />
                    
                    {/* Heavy Dark Gradient Overlay */}

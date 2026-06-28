@@ -1,42 +1,42 @@
-import React from 'react';
 import Image from 'next/image';
+import React from 'react';
 
 const useCases = [
   {
     id: 1,
-    title: 'Optimisation d’entrepôt industriel',
-    quote: '"Grâce à leur expertise, nous avons réduit nos coûts logistiques de 25% tout en améliorant nos délais de livraison. Un partenaire de confiance."',
     image: 'https://images.unsplash.com/photo-1586528116311-ad8ed7c86a76?q=80&w=1600&auto=format&fit=crop',
+    quote: '"Grâce à leur expertise, nous avons réduit nos coûts logistiques de 25% tout en améliorant nos délais de livraison. Un partenaire de confiance."',
+    title: 'Optimisation d’entrepôt industriel',
   },
   {
     id: 2,
-    title: 'Externalisation logistique PME',
-    quote: '"La visibilité en temps réel sur nos flux nous a permis de gagner en réactivité et de mieux servir nos clients. Une solution vraiment performante."',
     image: 'https://images.unsplash.com/photo-1553413002-9c2b4fe8bc60?q=80&w=1600&auto=format&fit=crop',
+    quote: '"La visibilité en temps réel sur nos flux nous a permis de gagner en réactivité et de mieux servir nos clients. Une solution vraiment performante."',
+    title: 'Externalisation logistique PME',
   },
   {
     id: 3,
-    title: 'Digitalisation des stocks',
-    quote: '"L\'accompagnement personnalisé et l\'expertise des équipes ont été déterminants dans la transformation de notre supply chain."',
     image: 'https://images.unsplash.com/photo-1565891741441-64926e441838?q=80&w=1600&auto=format&fit=crop',
+    quote: '"L\'accompagnement personnalisé et l\'expertise des équipes ont été déterminants dans la transformation de notre supply chain."',
+    title: 'Digitalisation des stocks',
   },
   {
     id: 4,
-    title: 'Mise en place KPI logistiques',
-    quote: '"Grâce à leur expertise, nous avons réduit nos coûts logistiques de 25% tout en améliorant nos délais de livraison. Un partenaire de confiance."',
     image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1600&auto=format&fit=crop',
+    quote: '"Grâce à leur expertise, nous avons réduit nos coûts logistiques de 25% tout en améliorant nos délais de livraison. Un partenaire de confiance."',
+    title: 'Mise en place KPI logistiques',
   },
   {
     id: 5,
-    title: 'Formation équipes logistiques',
-    quote: '"La visibilité en temps réel sur nos flux nous a permis de gagner en réactivité et de mieux servir nos clients. Une solution vraiment performante."',
     image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1600&auto=format&fit=crop',
+    quote: '"La visibilité en temps réel sur nos flux nous a permis de gagner en réactivité et de mieux servir nos clients. Une solution vraiment performante."',
+    title: 'Formation équipes logistiques',
   },
   {
     id: 6,
-    title: 'Traçabilité & visibilité supply chain',
-    quote: '"L\'accompagnement personnalisé et l\'expertise des équipes ont été déterminants dans la transformation de notre supply chain."',
     image: 'https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=1600&auto=format&fit=crop',
+    quote: '"L\'accompagnement personnalisé et l\'expertise des équipes ont été déterminants dans la transformation de notre supply chain."',
+    title: 'Traçabilité & visibilité supply chain',
   },
 ];
 
@@ -55,15 +55,15 @@ export const UseCaseGrid = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
           {useCases.map((useCase) => (
             <div 
-              key={useCase.id} 
               className="group relative flex flex-col w-full h-[580px] lg:h-[600px] rounded-[10px] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 bg-[#1D1D1B] border border-gray-200"
+              key={useCase.id}
             >
               {/* Background Image */}
               <div className="absolute top-0 left-0 w-full h-[65%]">
                 <img 
-                  src={useCase.image} 
-                  alt={useCase.title} 
+                  alt=""
                   className="w-full h-full object-cover rounded-t-[10px] transition-transform duration-700 group-hover:scale-105"
+                  src={useCase.image}
                 />
               </div>
 

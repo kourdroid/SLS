@@ -1,6 +1,6 @@
 'use client';
-import React, { useState } from 'react';
 import Link from 'next/link';
+import React, { useState } from 'react';
 
 const tabs = [
   { id: 'consulting', label: 'Consulting' },
@@ -12,7 +12,7 @@ export const ServicesSection = () => {
   const [activeTab, setActiveTab] = useState('consulting');
 
   return (
-    <section id="services" className="flex flex-col">
+    <section className="flex flex-col" id="services">
       {/* Top White Section */}
       <div className="bg-white pt-20 pb-12 w-full">
         <div className="container max-w-[var(--container-max-width)] mx-auto px-6 lg:px-12 text-center">
@@ -26,13 +26,13 @@ export const ServicesSection = () => {
           <div className="flex flex-wrap justify-center gap-4">
             {tabs.map((tab) => (
               <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
                 className={`px-10 py-3 rounded-lg font-semibold text-sm transition-all duration-300 min-w-[140px] ${
                   activeTab === tab.id
                     ? 'bg-[var(--color-primary)] text-[#1A1A1A] shadow-md'
                     : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB]'
                 }`}
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
               >
                 {tab.label}
               </button>
@@ -51,9 +51,9 @@ export const ServicesSection = () => {
             <div className="relative w-full h-full min-h-[400px] lg:min-h-[500px]">
               {/* Note: the image is a placeholder that visually matches the style of the screenshot */}
               <img 
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" 
-                alt="Consulting Strategy"
+                alt=""
                 className="absolute inset-0 w-full h-full object-cover"
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
               />
             </div>
 
@@ -79,9 +79,9 @@ export const ServicesSection = () => {
                   'Mesurable (KPI & résultats)',
                   'Adaptée à votre activité'
                 ].map((item, idx) => (
-                  <li key={idx} className="flex items-center gap-3">
-                    <svg className="w-5 h-5 text-[var(--color-primary)] shrink-0" viewBox="0 0 20 20" fill="currentColor">
-                      <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                  <li className="flex items-center gap-3" key={idx}>
+                    <svg className="w-5 h-5 text-[var(--color-primary)] shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <path clipRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fillRule="evenodd" />
                     </svg>
                     <span className="text-neutral-300 text-[15px]">{item}</span>
                   </li>
@@ -90,12 +90,12 @@ export const ServicesSection = () => {
 
               <div>
                 <Link 
-                  href="/consulting" 
                   className="inline-flex items-center gap-3 text-[var(--color-primary)] font-medium text-[15px] hover:text-[#FFCD0E]/80 transition-colors group"
+                  href="/consulting"
                 >
                   Voir le détails
-                  <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                  <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
                   </svg>
                 </Link>
               </div>

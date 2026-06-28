@@ -1,4 +1,5 @@
 import React from 'react';
+
 import { Button } from './Button';
 
 export const DigitalPlatform = () => {
@@ -23,10 +24,10 @@ export const DigitalPlatform = () => {
                 'Intégration simplifiée avec vos SI',
                 'Analyses avancées et prédictives'
               ].map((item, index) => (
-                <li key={index} className="flex items-center gap-4 text-neutral-200">
+                <li className="flex items-center gap-4 text-neutral-200" key={index}>
                   <div className="w-6 h-6 rounded-full bg-[var(--color-primary)]/20 flex items-center justify-center shrink-0">
-                    <svg className="w-4 h-4 text-[var(--color-primary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7" />
+                    <svg className="w-4 h-4 text-[var(--color-primary)]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" />
                     </svg>
                   </div>
                   <span className="font-medium">{item}</span>
@@ -35,7 +36,7 @@ export const DigitalPlatform = () => {
             </ul>
 
             <div className="pt-8">
-               <Button href="/solutions" variant="primary" className="text-lg px-8 py-4">
+               <Button className="text-lg px-8 py-4" href="/solutions" variant="primary">
                  Découvrir nos solutions
                </Button>
             </div>
@@ -47,9 +48,9 @@ export const DigitalPlatform = () => {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[var(--color-primary)]/10 blur-3xl rounded-full" />
             
             <img 
-              src="https://placehold.co/800x600/222222/FFCD0E?text=Dashboard+3D+Render" 
-              alt="Digital Platform Dashboard"
+              alt=""
               className="relative w-full h-auto rounded-xl shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500 border border-white/10"
+              src="https://placehold.co/800x600/222222/FFCD0E?text=Dashboard+3D+Render"
             />
           </div>
 

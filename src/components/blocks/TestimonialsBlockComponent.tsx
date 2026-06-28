@@ -1,24 +1,24 @@
-import React from 'react'
 import Link from 'next/link'
+import React from 'react'
 
-type MediaObject = { url?: string | null; alt?: string }
+type MediaObject = { alt?: string; url?: null | string }
 type Testimonial = { 
-  quote: string; 
   author: string; 
-  role?: string | null; 
-  company?: string | null; 
   avatar?: MediaObject | null; 
-  rating?: number | null 
+  company?: null | string;
+  quote: string;
+  rating?: null | number
+  role?: null | string;
 }
 
 interface TestimonialsBlockProps {
   heading: string
-  subheading?: string | null
-  testimonials?: Testimonial[] | null
+  subheading?: null | string
+  testimonials?: null | Testimonial[]
 }
 
 export function TestimonialsBlockComponent({ heading, subheading, testimonials }: TestimonialsBlockProps) {
-  if (!testimonials || testimonials.length === 0) return null
+  if (!testimonials || testimonials.length === 0) {return null}
 
   return (
     <section className="relative w-full pb-24" id="use-cases">
@@ -43,13 +43,13 @@ export function TestimonialsBlockComponent({ heading, subheading, testimonials }
           {/* Link Container */}
           <div className="mt-8 text-center md:text-left">
             <Link 
-              href="/cas-d-usage" 
               className="inline-flex items-center text-[#FFCD0E] font-medium hover:text-white transition-colors group"
+              href="/cas-d-usage"
             >
               En savoir plus
-              <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="10" strokeWidth="1.5"/>
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M11 8l4 4-4 4" />
+                <path d="M11 8l4 4-4 4" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" />
               </svg>
             </Link>
           </div>
@@ -61,14 +61,14 @@ export function TestimonialsBlockComponent({ heading, subheading, testimonials }
              <div className="flex overflow-x-auto gap-6 sm:gap-8 snap-x snap-mandatory pb-8 pt-4 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
                {testimonials.map((t, i) => (
                  <div 
-                   key={i}
                    className="shrink-0 w-[300px] md:w-[340px] xl:w-[360px] h-[480px] relative rounded-2xl overflow-hidden shadow-[0_10px_40px_rgba(0,0,0,0.15)] snap-start group border border-white/5 cursor-pointer isolate"
+                   key={i}
                  >
                    {/* Background Image Cover */}
                    <img 
-                     src={t.avatar?.url || 'https://images.unsplash.com/photo-1586528116311-ad8ed7c80a30?q=80&w=2070&auto=format&fit=crop'}
-                     alt={t.author}
+                     alt={t.avatar?.url ? (t.avatar.alt || t.author) : ""}
                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 z-0"
+                     src={t.avatar?.url || 'https://images.unsplash.com/photo-1586528116311-ad8ed7c80a30?q=80&w=2070&auto=format&fit=crop'}
                    />
                    
                    {/* Heavy Dark Gradient Overlay */}

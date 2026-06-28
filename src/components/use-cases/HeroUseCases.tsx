@@ -1,5 +1,5 @@
-import React from 'react';
 import Image from 'next/image';
+import React from 'react';
 
 export const HeroUseCases = () => {
   return (
@@ -7,9 +7,9 @@ export const HeroUseCases = () => {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img 
-          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c86a76?q=80&w=2346&auto=format&fit=crop" 
-          alt="Use Cases Hero Background" 
+          alt=""
           className="w-full h-full object-cover object-center"
+          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c86a76?q=80&w=2346&auto=format&fit=crop"
         />
       </div>
       

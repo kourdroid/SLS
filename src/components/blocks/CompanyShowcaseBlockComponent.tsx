@@ -1,28 +1,28 @@
-import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
+import React from 'react'
 
-type MediaObject = { url?: string | null; alt?: string; width?: number; height?: number }
-type StatItem = { value: string; label: string }
+type MediaObject = { alt?: string; height?: number; url?: null | string; width?: number }
+type StatItem = { label: string; value: string }
 
 interface CompanyShowcaseBlockProps {
+  ctaLabel?: null | string
+  ctaLink?: null | string
+  description?: null | string
   heading: string
-  subheading?: string | null
-  description?: string | null
   image?: MediaObject | null
-  stats?: StatItem[] | null
-  ctaLabel?: string | null
-  ctaLink?: string | null
+  stats?: null | StatItem[]
+  subheading?: null | string
 }
 
 export function CompanyShowcaseBlockComponent({
-  heading,
-  subheading, // Unused in static, keeping for flexibility
-  description,
-  image,
-  stats, // Keeping stats rendering if provided, although not in static
   ctaLabel,
   ctaLink,
+  description,
+  heading,
+  image,
+  stats, // Keeping stats rendering if provided, although not in static
+  subheading, // Unused in static, keeping for flexibility
 }: CompanyShowcaseBlockProps) {
 
   // Process description to split by double newlines if it's plain text, 
@@ -38,10 +38,10 @@ export function CompanyShowcaseBlockComponent({
           {/* Left: Video/Image Thumbnail */}
           <div className="relative w-full rounded-2xl overflow-hidden shadow-lg aspect-video group cursor-pointer">
             <Image
-              src={image?.url || "https://images.unsplash.com/photo-1587293852726-0e1d163351ec?q=80&w=2070&auto=format&fit=crop"}
-              alt={image?.alt ?? heading}
-              fill
+              alt={image?.url ? (image?.alt ?? heading) : ""}
               className="object-cover transition-transform duration-700 group-hover:scale-105"
+              fill
+              src={image?.url || "https://images.unsplash.com/photo-1587293852726-0e1d163351ec?q=80&w=2070&auto=format&fit=crop"}
             />
             {/* Play Button Overlay */}
             <div className="absolute inset-0 flex items-center justify-center bg-black/10 group-hover:bg-black/20 transition-colors duration-300">
@@ -83,7 +83,7 @@ export function CompanyShowcaseBlockComponent({
             {stats && stats.length > 0 && (
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-4">
                 {stats.map((stat, i) => (
-                  <div key={i} className="text-center p-4 bg-neutral-50 rounded-lg">
+                  <div className="text-center p-4 bg-neutral-50 rounded-lg" key={i}>
                     <div className="text-2xl font-bold text-[#1A1A1A] font-['Rubik']">{stat.value}</div>
                     <div className="text-xs text-neutral-500 mt-1">{stat.label}</div>
                   </div>
@@ -95,12 +95,12 @@ export function CompanyShowcaseBlockComponent({
             {(ctaLabel && ctaLink) && (
               <div className="pt-2">
                 <Link 
-                  href={ctaLink} 
                   className="inline-flex items-center gap-2 text-[var(--color-primary)] font-semibold text-lg group"
+                  href={ctaLink}
                 >
                   {ctaLabel}
-                  <svg className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                  <svg className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
                   </svg>
                 </Link>
               </div>

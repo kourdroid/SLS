@@ -15,9 +15,9 @@ export const AboutDetails = () => {
             <div className="w-full aspect-square mx-auto mb-6 rounded-md overflow-hidden bg-neutral-800 shrink-0 border border-neutral-700/50">
                {/* Grayscale filter and slight opacity to match the serious tone of the screenshot */}
                <img 
-                 src="/about/tarik.jpg" 
                  alt="Tarik Zaghloul" 
                  className="w-full h-full object-cover grayscale opacity-90 contrast-125" 
+                 src="/about/tarik.jpg"
                />
             </div>
             
@@ -37,8 +37,8 @@ export const AboutDetails = () => {
             <div className="flex justify-center items-center gap-2 mt-auto text-neutral-400">
                <span className="text-[12px] font-semibold tracking-wide">TARIK ZAGHLOUL</span>
                {/* Microphone/Pin SVG Icon mimicking the screenshot */}
-               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                 <path strokeLinecap="round" strokeLinejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+               <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                 <path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" strokeLinecap="round" strokeLinejoin="round" />
                </svg>
             </div>
           </div>
@@ -47,9 +47,9 @@ export const AboutDetails = () => {
           <div className="lg:col-span-8 xl:col-span-8 flex flex-col h-full bg-white">
             <div className="relative w-full rounded-md md:rounded-xl overflow-hidden shadow-sm aspect-[16/9] mb-8 group cursor-pointer shrink-0">
               <img 
-                src="https://images.unsplash.com/photo-1587293852726-0e1d163351ec?q=80&w=2070&auto=format&fit=crop" 
-                alt="SLS Partner Plaque Video"
+                alt=""
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                src="https://images.unsplash.com/photo-1587293852726-0e1d163351ec?q=80&w=2070&auto=format&fit=crop"
               />
               <div className="absolute inset-0 flex items-center justify-center bg-black/5 group-hover:bg-black/10 transition-colors duration-300">
                 {/* Thin transparent white circle with solid white inner triangle */}

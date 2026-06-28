@@ -1,4 +1,5 @@
 import React from 'react';
+
 import { Button } from './Button';
 
 export const ConsultingHighlight = () => {
@@ -10,9 +11,9 @@ export const ConsultingHighlight = () => {
           {/* Left Block: Image with Overlay Tag */}
           <div className="relative rounded-2xl overflow-hidden shadow-xl aspect-square md:aspect-[4/3] lg:aspect-square">
             <img 
-              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop" 
-              alt="Consulting Meeting"
+              alt=""
               className="w-full h-full object-cover"
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop"
             />
             {/* Yellow Tag Overlay */}
             <div className="absolute top-8 left-8 bg-[var(--color-primary)] text-[#1A1A1A] font-bold px-6 py-2 rounded-full uppercase text-sm tracking-wide shadow-md">
@@ -32,7 +33,7 @@ export const ConsultingHighlight = () => {
             {/* Micro Stats/Value Props Grid */}
             <div className="grid grid-cols-2 gap-4 pt-4">
               {['Expertise Sectorielle', 'Conseil Stratégique', 'Innovation Digitale', 'Accompagnement Sur-Mesure'].map((value, idx) => (
-                <div key={idx} className="bg-white p-4 rounded-xl border border-neutral-100 shadow-sm flex items-center gap-3">
+                <div className="bg-white p-4 rounded-xl border border-neutral-100 shadow-sm flex items-center gap-3" key={idx}>
                   <div className="w-2 h-2 rounded-full bg-[var(--color-primary)] shrink-0" />
                   <span className="font-medium text-[#1A1A1A] text-sm">{value}</span>
                 </div>
@@ -40,7 +41,7 @@ export const ConsultingHighlight = () => {
             </div>
 
             <div className="pt-6">
-               <Button href="/consulting" variant="primary" className="text-lg px-8 py-4">
+               <Button className="text-lg px-8 py-4" href="/consulting" variant="primary">
                  En savoir plus
                </Button>
             </div>
