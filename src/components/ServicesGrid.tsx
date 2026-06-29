@@ -29,7 +29,7 @@ export const ServicesGrid = () => {
               key={index} 
               className="bg-white p-10 rounded-2xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-neutral-100 group flex flex-col h-full hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-all duration-300"
             >
-              <h3 className="text-2xl font-bold mb-4 text-[#1A1A1A] group-hover:text-[var(--color-primary)] transition-colors">
+              <h3 className="text-2xl font-bold mb-4 text-[var(--color-stone-900)] group-hover:text-[var(--color-primary)] transition-colors">
                 {service.title}
               </h3>
               <p className="text-[#666666] mb-8 flex-grow leading-relaxed">

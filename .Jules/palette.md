@@ -1,3 +1,3 @@
-## 2024-05-20 - Primary Button Contrast
-Learning: The primary design system color (#FFCD0E) has insufficient visual contrast with white text, causing accessibility and legibility issues.
-Action: Updated buttons and active states using the primary background color to use dark text (#1A1A1A) instead of white text.
+2026-06-29 - [Color Contrast Accessibility on Primary Colors]
+Learning: The primary design system color `var(--color-primary)` (yellow) requires dark text like `var(--color-stone-900)` to maintain accessible visual contrast, avoiding white text on yellow components.
+Action: Always use dark text (like var(--color-stone-900)) rather than white text when designing UI components over a background with var(--color-primary) to ensure adequate contrast.
