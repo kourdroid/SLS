@@ -19,8 +19,12 @@ export function generateSeoMetadata({
   const finalTitle = title ? `${title} | SLS Partner` : 'SLS Partner | Consulting & Supply Chain Casablanca'
   const finalDescription = description ?? 'Cabinet de conseil spécialisé en optimisation de la supply chain, logistique 3PL, et formation professionnelle au Maroc.'
 
+  // SEO Optimization: For the top-level title, we strictly return the raw `title` (or let it be undefined).
+  // Next.js will automatically apply the `title.template` from layout.tsx (e.g., "%s | SLS Partner").
+  // If we returned a fallback string here, Next.js would incorrectly append the template to the fallback as well.
+  // We keep `finalTitle` manually suffixed for OpenGraph and Twitter, as they do not inherit the Next.js template.
   return {
-    title: finalTitle,
+    title: title,
     description: finalDescription,
     robots: noIndex ? { index: false, follow: false } : { index: true, follow: true },
     alternates: canonicalUrl ? { canonical: canonicalUrl } : undefined,
