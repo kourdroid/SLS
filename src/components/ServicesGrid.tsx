@@ -38,10 +38,10 @@ export const ServicesGrid = () => {
               
               <Link 
                 href={service.link}
-                className="inline-flex items-center gap-2 text-[var(--color-primary)] font-semibold uppercase tracking-wide text-sm hover:gap-3 transition-all"
+                className="inline-flex items-center gap-2 text-[var(--color-primary)] font-semibold uppercase tracking-wide text-sm transition-all group/link"
               >
                 En savoir plus
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="w-5 h-5 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </Link>
