@@ -1,17 +1,19 @@
-import React from 'react';
-import { Hero3PL } from '@/components/3pl/Hero3PL';
-import { Why3PL } from '@/components/3pl/Why3PL';
+import type { Metadata } from 'next';
+
 import { Domains3PL } from '@/components/3pl/Domains3PL';
+import { Hero3PL } from '@/components/3pl/Hero3PL';
 import { Methodology3PL } from '@/components/3pl/Methodology3PL';
+import { Why3PL } from '@/components/3pl/Why3PL';
 import { generateSeoMetadata } from '@/lib/seo/metadata';
+import React from 'react';
 
 // SEO optimization: Using generateSeoMetadata ensures consistent metadata structure (OpenGraph, Twitter)
 // and providing a canonical URL prevents duplicate content issues in search engines.
-export async function generateMetadata() {
+export function generateMetadata(): Metadata {
   return generateSeoMetadata({
-    title: 'Logistique 3PL & Externalisation',
-    description: 'Solutions d\'externalisation logistique 3PL sur mesure pour optimiser votre chaîne d\'approvisionnement.',
     canonicalUrl: 'https://slspartner.ma/services/3pl',
+    description: 'Solutions d\'externalisation logistique 3PL sur mesure pour optimiser votre chaîne d\'approvisionnement.',
+    title: 'Logistique 3PL & Externalisation',
   });
 }
 
