@@ -20,7 +20,8 @@ export function generateSeoMetadata({
   const finalDescription = description ?? 'Cabinet de conseil spécialisé en optimisation de la supply chain, logistique 3PL, et formation professionnelle au Maroc.'
 
   return {
-    title: finalTitle,
+    // SEO optimization: Let Next.js use layout.tsx title.template to avoid duplicate suffixes (e.g. "Title | Brand | Brand")
+    title: title ?? undefined,
     description: finalDescription,
     robots: noIndex ? { index: false, follow: false } : { index: true, follow: true },
     alternates: canonicalUrl ? { canonical: canonicalUrl } : undefined,
