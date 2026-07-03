@@ -50,9 +50,10 @@ export const ServicesSection = () => {
             {/* Left Image (No padding, touches the edges of its grid cell) */}
             <div className="relative w-full h-full min-h-[400px] lg:min-h-[500px]">
               {/* Note: the image is a placeholder that visually matches the style of the screenshot */}
+              {/* SEO: Using an empty alt text for generic placeholder images to avoid confusing search engine bots */}
               <img 
                 src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" 
-                alt="Consulting Strategy"
+                alt=""
                 className="absolute inset-0 w-full h-full object-cover"
               />
             </div>

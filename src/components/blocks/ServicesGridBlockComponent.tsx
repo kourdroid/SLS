@@ -77,9 +77,10 @@ export function ServicesGridBlockComponent({ heading, subheading, services }: Se
                   className="absolute inset-0 w-full h-full object-cover"
                 />
               ) : (
+                /* SEO: Using an empty alt text for generic placeholder images to avoid confusing search engine bots */
                 <img 
                   src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" 
-                  alt={activeService.title}
+                  alt=""
                   className="absolute inset-0 w-full h-full object-cover"
                 />
               )}
