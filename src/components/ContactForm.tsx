@@ -17,7 +17,7 @@ export function ContactForm() {
             <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
           </svg>
         </div>
-        <h3 className="text-xl font-bold text-[#1A1A1A] font-[&#39;Rubik&#39;]">Message envoyé !</h3>
+        <h3 className="text-xl font-bold text-[var(--color-stone-900)] font-[&#39;Rubik&#39;]">Message envoyé !</h3>
         <p className="text-neutral-500 text-sm max-w-sm">{state.message}</p>
         <button
           onClick={() => window.location.reload()}
@@ -42,45 +42,45 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {/* Prénom */}
-        <div className="flex flex-col gap-1.5">
-          <label htmlFor="firstName" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Prénom *</label>
+        <div className="flex flex-col gap-1.5 group">
+          <label htmlFor="firstName" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Prénom *</label>
           <input id="firstName" name="firstName" type="text" placeholder="Votre prénom" required
-            className="w-full bg-[#f4f4f4] rounded-[4px] py-2.5 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] transition-shadow" />
+            className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-2.5 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] transition-shadow" />
         </div>
 
         {/* Nom */}
-        <div className="flex flex-col gap-1.5">
-          <label htmlFor="lastName" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Nom *</label>
+        <div className="flex flex-col gap-1.5 group">
+          <label htmlFor="lastName" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Nom *</label>
           <input id="lastName" name="lastName" type="text" placeholder="Votre nom" required
-            className="w-full bg-[#f4f4f4] rounded-[4px] py-2.5 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] transition-shadow" />
+            className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-2.5 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] transition-shadow" />
         </div>
 
         {/* Entreprise */}
-        <div className="flex flex-col gap-1.5">
-          <label htmlFor="company" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Entreprise *</label>
+        <div className="flex flex-col gap-1.5 group">
+          <label htmlFor="company" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Entreprise *</label>
           <input id="company" name="company" type="text" placeholder="Nom de votre entreprise" required
-            className="w-full bg-[#f4f4f4] rounded-[4px] py-2.5 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] transition-shadow" />
+            className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-2.5 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] transition-shadow" />
         </div>
 
         {/* Email */}
-        <div className="flex flex-col gap-1.5">
-          <label htmlFor="email" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Email professionnel *</label>
+        <div className="flex flex-col gap-1.5 group">
+          <label htmlFor="email" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Email professionnel *</label>
           <input id="email" name="email" type="email" placeholder="votre.email@entreprise" required
-            className="w-full bg-[#f4f4f4] rounded-[4px] py-2.5 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] transition-shadow" />
+            className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-2.5 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] transition-shadow" />
         </div>
 
         {/* Téléphone */}
-        <div className="flex flex-col gap-1.5">
-          <label htmlFor="phone" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Téléphone *</label>
+        <div className="flex flex-col gap-1.5 group">
+          <label htmlFor="phone" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Téléphone *</label>
           <input id="phone" name="phone" type="tel" placeholder="Votre numéro de téléphone" required
-            className="w-full bg-[#f4f4f4] rounded-[4px] py-2.5 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] transition-shadow" />
+            className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-2.5 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] transition-shadow" />
         </div>
 
         {/* Sujet */}
-        <div className="flex flex-col gap-1.5 relative">
-          <label htmlFor="subject" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Sujet</label>
+        <div className="flex flex-col gap-1.5 relative group">
+          <label htmlFor="subject" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Sujet</label>
           <select id="subject" name="subject"
-            className="w-full bg-[#f4f4f4] rounded-[4px] py-2.5 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] appearance-none transition-shadow cursor-pointer">
+            className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-2.5 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] appearance-none transition-shadow cursor-pointer">
             <option>Demande de Rendez-vous</option>
             <option>Demande de devis</option>
             <option>Information sur vos services</option>
@@ -95,19 +95,19 @@ export function ContactForm() {
       </div>
 
       {/* Message */}
-      <div className="flex flex-col gap-1.5 mt-2">
-        <label htmlFor="message" className="text-[#6B7280] text-[13px] font-[&#39;Rubik&#39;] font-medium">Message *</label>
+      <div className="flex flex-col gap-1.5 mt-2 group">
+        <label htmlFor="message" className="text-[var(--color-grey)] group-focus-within:text-[var(--color-stone-900)] text-[13px] transition-colors font-[&#39;Rubik&#39;] font-medium">Message *</label>
         <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre besoin" rows={4} required
-          className="w-full bg-[#f4f4f4] rounded-[4px] py-3 px-4 text-[#1A1A1A] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[#FFCD0E] resize-none transition-shadow" />
+          className="w-full bg-[var(--color-neutral-100)] rounded-[4px] py-3 px-4 text-[var(--color-stone-900)] text-[14px] font-[&#39;Rubik&#39;] font-light placeholder:text-[#9CA3AF] focus:outline-none focus:ring-1 focus:ring-[var(--color-primary)] resize-none transition-shadow" />
       </div>
 
       {/* Privacy checkbox */}
       <div className="flex items-center gap-2 mt-4">
         <input type="checkbox" id="acceptPolicy" name="acceptPolicy" required
-          className="w-3.5 h-3.5 rounded-sm border-gray-300 text-[#FFCD0E] focus:ring-[#FFCD0E] accent-[#FFCD0E] cursor-pointer" />
+          className="w-3.5 h-3.5 rounded-sm border-gray-300 text-[var(--color-primary)] focus:ring-[var(--color-primary)] accent-[var(--color-primary)] cursor-pointer" />
         <label htmlFor="acceptPolicy" className="text-[#6B7280] text-[11px] font-[&#39;Rubik&#39;]">
           Veuillez accepter notre politique de confidentialité.{' '}
-          <Link href="/politique-de-confidentialite" className="text-[#FFCD0E] hover:underline transition-all font-medium">
+          <Link href="/politique-de-confidentialite" className="text-[var(--color-primary)] hover:underline transition-all font-medium">
             Politique de Confidentialité.
           </Link>
         </label>
@@ -116,7 +116,7 @@ export function ContactForm() {
       {/* Submit */}
       <div className="mt-8 flex justify-center w-full">
         <button type="submit" disabled={isPending}
-          className="bg-[#FFCD0E] hover:bg-[#FFCD0E]/90 disabled:opacity-60 disabled:cursor-not-allowed text-[#1A1A1A] px-8 py-3 rounded-[4px] font-bold font-[&#39;Rubik&#39;] text-[14px] transition-all flex items-center justify-center gap-2 group shadow-sm active:scale-95">
+          className="bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/90 disabled:opacity-60 disabled:cursor-not-allowed text-[var(--color-stone-900)] px-8 py-3 rounded-[4px] font-bold font-[&#39;Rubik&#39;] text-[14px] transition-all flex items-center justify-center gap-2 group shadow-sm active:scale-95">
           {isPending ? 'Envoi en cours...' : 'Envoyer ma demande'}
           {!isPending && (
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transform transition-transform group-hover:translate-x-1">
