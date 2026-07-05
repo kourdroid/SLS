@@ -16,24 +16,27 @@ export function generateSeoMetadata({
   canonicalUrl,
 }: SEOProps = {}): Metadata {
   const baseUrl = process.env.NEXT_PUBLIC_SERVER_URL ?? 'https://slspartner.ma'
-  const finalTitle = title ? `${title} | SLS Partner` : 'SLS Partner | Consulting & Supply Chain Casablanca'
+  // SEO optimization: Return raw title so Next.js layout.tsx title.template can correctly append suffix without duplication
+  const rawTitle = title ? title : undefined
+  const formattedTitle = title ? `${title} | SLS Partner` : 'SLS Partner | Consulting & Supply Chain Casablanca'
   const finalDescription = description ?? 'Cabinet de conseil spécialisé en optimisation de la supply chain, logistique 3PL, et formation professionnelle au Maroc.'
 
   return {
-    title: finalTitle,
+    title: rawTitle,
     description: finalDescription,
     robots: noIndex ? { index: false, follow: false } : { index: true, follow: true },
-    alternates: canonicalUrl ? { canonical: canonicalUrl } : undefined,
+    // SEO optimization: Omit canonical URL when page is noIndex to avoid conflicting search engine directives
+    alternates: (canonicalUrl && !noIndex) ? { canonical: canonicalUrl } : undefined,
     openGraph: {
       type: 'website',
-      title: finalTitle,
+      title: formattedTitle, // OG and Twitter do not inherit Next.js layout title template automatically
       description: finalDescription,
       url: canonicalUrl ?? baseUrl,
       images: image ? [{ url: image }] : [],
     },
     twitter: {
       card: 'summary_large_image',
-      title: finalTitle,
+      title: formattedTitle,
       description: finalDescription,
       images: image ? [image] : [],
     },
