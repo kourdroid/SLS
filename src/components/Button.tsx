@@ -15,10 +15,10 @@ export const Button: React.FC<ButtonProps> = ({
   children,
   ...props
 }) => {
-  const baseStyles = 'inline-flex items-center justify-center font-bold px-6 py-3 rounded-full transition-all duration-300';
+  const baseStyles = 'inline-flex items-center justify-center font-bold px-6 py-3 rounded-md transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0';
   
   const variants = {
-    primary: 'bg-[var(--color-primary)] text-[var(--color-stone-900)] hover:bg-[#e5b80c]',
+    primary: 'bg-[var(--color-primary)] text-[var(--color-stone-900)] hover:bg-[#e5b80c] shadow-sm hover:shadow-md border-none',
     outline: 'border-2 border-[var(--color-stone-900)] text-[var(--color-stone-900)] hover:bg-[var(--color-stone-900)] hover:text-white',
     ghost: 'text-[var(--color-stone-900)] hover:bg-black/5',
   };
