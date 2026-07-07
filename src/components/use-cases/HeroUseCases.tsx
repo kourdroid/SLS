@@ -1,15 +1,16 @@
-import React from 'react';
 import Image from 'next/image';
+import React from 'react';
 
 export const HeroUseCases = () => {
   return (
     <section className="relative w-full h-[948px] bg-[#1D1D1B] overflow-hidden flex items-start">
       {/* Background Image */}
       <div className="absolute inset-0">
+        {/* SEO: Empty alt attribute used for decorative placeholder image to prevent screen reader noise */}
         <img 
-          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c86a76?q=80&w=2346&auto=format&fit=crop" 
-          alt="Use Cases Hero Background" 
+          alt=""
           className="w-full h-full object-cover object-center"
+          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c86a76?q=80&w=2346&auto=format&fit=crop"
         />
       </div>
       
